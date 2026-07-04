@@ -1,6 +1,7 @@
 const STORE_LINKS = {
     ios: "https://apps.apple.com/app/id6757607918",
-    mac: "https://apps.apple.com/app/id6757607918"
+    mac: "https://apps.apple.com/app/id6757607918",
+    chrome: "https://chromewebstore.google.com/detail/passo/foganognoheefgiklkinadlkjkgbikge"
 };
 
 document.querySelectorAll("[data-store-link]").forEach((link) => {
@@ -80,9 +81,10 @@ const translations = {
         cta_title: "Clean, native password management for iPhone and Mac.",
         cta_dl_ios: "Download for iPhone",
         cta_dl_mac: "Download for Mac",
+        cta_dl_chrome: "Add Chrome Extension",
         chip_ios: "iOS &amp; iPadOS",
         chip_mac: "macOS Native",
-        chip_safari: "Safari Extension",
+        chip_browser_extensions: "Safari &amp; Chrome Extensions",
         chip_passkeys: "Passkeys",
         chip_cli: "Developer CLI"
     },
@@ -155,9 +157,10 @@ const translations = {
         cta_title: "纯粹、原生的 iPhone 和 Mac 密码管理体验。",
         cta_dl_ios: "下载 iPhone 版",
         cta_dl_mac: "下载 Mac 版",
+        cta_dl_chrome: "安装 Chrome 扩展",
         chip_ios: "iOS &amp; iPadOS",
         chip_mac: "macOS 原生",
-        chip_safari: "Safari 扩展",
+        chip_browser_extensions: "Safari 与 Chrome 扩展",
         chip_passkeys: "通行密钥",
         chip_cli: "开发者命令行 (CLI)"
     },
@@ -230,9 +233,10 @@ const translations = {
         cta_title: "iPhoneとMacのための、洗練されたネイティブなパスワード管理体験。",
         cta_dl_ios: "iPhone版をダウンロード",
         cta_dl_mac: "Mac版をダウンロード",
+        cta_dl_chrome: "Chrome 拡張機能を追加",
         chip_ios: "iOS &amp; iPadOS",
         chip_mac: "macOS ネイティブ",
-        chip_safari: "Safari 拡張機能",
+        chip_browser_extensions: "Safari と Chrome 拡張機能",
         chip_passkeys: "パスキー",
         chip_cli: "開発者向け CLI"
     }
