@@ -13,16 +13,19 @@ document.querySelectorAll("[data-store-link]").forEach((link) => {
 
 const translations = {
     en: {
-        title: "Passo | Password Manager",
-        description: "Passo is a beautiful, native password manager for iPhone and Mac with local libraries, biometric unlock, iCloud sync, and passkeys.",
+        title: "Passo | Local First, Agent Friendly Password Manager",
+        description: "Passo is a local-first, agent-friendly password manager for iPhone and Mac with encrypted vaults, biometric unlock, private iCloud sync, passkeys, and a secure local CLI.",
+        og_title: "Passo | Local First, Agent Friendly Password Manager",
+        og_description: "A local-first password manager for iPhone and Mac with encrypted vaults, private iCloud sync, passkeys, and a secure local CLI.",
         nav_features: "Features",
         nav_pricing: "Pricing",
         nav_platforms: "Platforms",
         nav_privacy: "Privacy",
         cta_get: "Get Passo",
-        hero_eyebrow: "<span class=\"pulse-dot\"></span> Next-gen Password Manager",
-        hero_title: "Passwords &amp; passkeys,<br> <span class=\"text-gradient\">beautifully secure.</span>",
-        hero_text: "Passo is a stunningly secure password manager for iPhone and Mac, featuring instant unlock, seamless iCloud sync, and native biometric integration.",
+        menu_label: "Open navigation",
+        hero_eyebrow: "<span class=\"pulse-dot\"></span> Local First, Agent Friendly",
+        hero_title: "Local first. Agent friendly.<br> <span class=\"text-gradient\">Beautifully secure.</span>",
+        hero_text: "Passo keeps your vault encrypted on your device, with private iCloud sync when you choose it—and a secure local CLI for the automations and agents you trust.",
         hero_dl_ios: "Download for iOS",
         hero_dl_mac: "Download for Mac",
         point_local: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path></svg> Local Vault",
@@ -49,6 +52,16 @@ const translations = {
         feat4_desc: "Lightning-fast autofill for Safari and Chrome with native iOS and macOS extension support.",
         feat5_title: "Developer CLI",
         feat5_desc: "Manage your passwords directly from the terminal with a secure and fast macOS CLI tool.",
+        trust_eyebrow: "Built for trust",
+        trust_title: "Your secrets stay yours.",
+        trust_text: "Passo is designed to minimize who can see your password manager data—whether you keep it on one device or choose to sync.",
+        trust_link: "Read our privacy approach",
+        trust1_title: "Encrypted on-device",
+        trust1_desc: "Your password manager data is encrypted locally before it is stored.",
+        trust2_title: "Private iCloud sync",
+        trust2_desc: "When enabled, encrypted data syncs through your private iCloud account.",
+        trust3_title: "Local automation",
+        trust3_desc: "Use Passo’s secure local CLI in the workflows and agents you choose.",
         pricing_eyebrow: "Pricing",
         pricing_title: "Simple pricing, no surprises.",
         pricing_subtitle: "Everything you need is free to start. Unlock iCloud sync for the full cross-device experience.",
@@ -86,19 +99,25 @@ const translations = {
         chip_mac: "macOS Native",
         chip_browser_extensions: "Safari &amp; Chrome Extensions",
         chip_passkeys: "Passkeys",
-        chip_cli: "Developer CLI"
+        chip_cli: "Developer CLI",
+        footer_privacy: "Privacy Policy",
+        footer_terms: "Terms of Service",
+        footer_support: "Support"
     },
     zh: {
-        title: "Passo | 密码管理器",
-        description: "Passo 是一款为 iPhone 和 Mac 打造的密码管理器，原生且精美。提供本地密码库、生物识别解锁、iCloud 同步及通行密钥支持。",
+        title: "Passo | 本地优先、智能体友好的密码管理器",
+        description: "Passo 是一款面向 iPhone 和 Mac 的本地优先、智能体友好的密码管理器，提供加密密码库、生物识别解锁、私有 iCloud 同步、通行密钥和安全本地 CLI。",
+        og_title: "Passo | 本地优先、智能体友好的密码管理器",
+        og_description: "本地优先的 iPhone 和 Mac 密码管理器，提供加密密码库、私有 iCloud 同步、通行密钥和安全本地 CLI。",
         nav_features: "功能",
         nav_pricing: "价格",
         nav_platforms: "平台",
         nav_privacy: "隐私",
         cta_get: "获取 Passo",
-        hero_eyebrow: "<span class=\"pulse-dot\"></span> 新一代密码管理器",
-        hero_title: "密码与通行密钥，<br> <span class=\"text-gradient\">优美，且绝对安全。</span>",
-        hero_text: "Passo 是一款极为安全且赏心悦目的 iPhone 和 Mac 密码管理器。带来瞬间解锁、无缝 iCloud 同步以及原生的生物识别集成体验。",
+        menu_label: "打开导航",
+        hero_eyebrow: "<span class=\"pulse-dot\"></span> 本地优先，智能体友好",
+        hero_title: "本地优先，智能体友好。<br> <span class=\"text-gradient\">优美，且绝对安全。</span>",
+        hero_text: "Passo 将你的密码库加密保存在设备上；由你决定是否启用私有 iCloud 同步，并通过安全的本地 CLI 服务于你信任的自动化与智能体。",
         hero_dl_ios: "下载 iOS 版",
         hero_dl_mac: "下载 Mac 版",
         point_local: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path></svg> 本地密码库",
@@ -125,6 +144,16 @@ const translations = {
         feat4_desc: "提供原生 iOS 与 macOS 扩展支持，在 Safari 和 Chrome 中体验极速自动填充。",
         feat5_title: "开发者命令行",
         feat5_desc: "通过安全且快速的 macOS 命令行工具，直接在终端管理您的密码。",
+        trust_eyebrow: "以信任为本",
+        trust_title: "你的秘密，始终属于你。",
+        trust_text: "无论仅在一台设备上使用，还是选择同步，Passo 都旨在尽可能减少能看到你密码管理数据的人与服务。",
+        trust_link: "了解我们的隐私方式",
+        trust1_title: "设备本地加密",
+        trust1_desc: "密码管理数据会先在本地加密，再被储存。",
+        trust2_title: "私有 iCloud 同步",
+        trust2_desc: "启用后，加密数据会通过你私有的 iCloud 账户同步。",
+        trust3_title: "本地自动化",
+        trust3_desc: "在你选择的工作流与智能体中，使用 Passo 安全的本地 CLI。",
         pricing_eyebrow: "收费方案",
         pricing_title: "价格透明，无隐形消费。",
         pricing_subtitle: "免费功能满足日常所需。升级 Premium 开启多设备 iCloud 无缝同步。",
@@ -162,19 +191,25 @@ const translations = {
         chip_mac: "macOS 原生",
         chip_browser_extensions: "Safari 与 Chrome 扩展",
         chip_passkeys: "通行密钥",
-        chip_cli: "开发者命令行 (CLI)"
+        chip_cli: "开发者命令行 (CLI)",
+        footer_privacy: "隐私政策",
+        footer_terms: "服务条款",
+        footer_support: "支持"
     },
     ja: {
-        title: "Passo | パスワードマネージャー",
-        description: "Passoは、iPhoneとMacのために作られた、美しくネイティブなパスワードマネージャーです。ローカル保管庫、生体認証、iCloud同期、パスキーに完全対応しています。",
+        title: "Passo | ローカルファースト、エージェントフレンドリーなパスワードマネージャー",
+        description: "Passoは、iPhoneとMacのためのローカルファーストでエージェントフレンドリーなパスワードマネージャーです。暗号化された保管庫、プライベートなiCloud同期、パスキー、安全なローカルCLIを提供します。",
+        og_title: "Passo | ローカルファースト、エージェントフレンドリーなパスワードマネージャー",
+        og_description: "暗号化された保管庫、プライベートなiCloud同期、パスキー、安全なローカルCLIを備えたパスワードマネージャー。",
         nav_features: "機能",
         nav_pricing: "料金",
         nav_platforms: "プラットフォーム",
         nav_privacy: "プライバシー",
         cta_get: "Passoを入手",
-        hero_eyebrow: "<span class=\"pulse-dot\"></span> 次世代のパスワードマネージャー",
-        hero_title: "パスワードとパスキーを、<br> <span class=\"text-gradient\">美しく、そして安全に。</span>",
-        hero_text: "Passoは、iPhoneとMacのためにデザインされた、安全で美しいパスワードマネージャー。瞬時のロック解除、シームレスなiCloud同期、そしてネイティブな生体認証で、あなたのデジタルライフを守ります。",
+        menu_label: "ナビゲーションを開く",
+        hero_eyebrow: "<span class=\"pulse-dot\"></span> ローカルファースト、エージェントフレンドリー",
+        hero_title: "ローカルファースト。エージェントフレンドリー。<br> <span class=\"text-gradient\">美しく、そして安全に。</span>",
+        hero_text: "Passoは保管庫をデバイス上で暗号化。必要なときだけプライベートなiCloud同期を選択でき、信頼する自動化やエージェントには安全なローカルCLIを利用できます。",
         hero_dl_ios: "iOS版をダウンロード",
         hero_dl_mac: "Mac版をダウンロード",
         point_local: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path></svg> ローカル保管庫",
@@ -201,6 +236,16 @@ const translations = {
         feat4_desc: "ネイティブのiOSおよびmacOS拡張機能により、SafariやChromeでの超高速な自動入力を実現します。",
         feat5_title: "開発者向け CLI",
         feat5_desc: "安全で高速な macOS 用 CLI ツールを使用して、ターミナルから直接パスワードを管理できます。",
+        trust_eyebrow: "信頼のための設計",
+        trust_title: "あなたの秘密は、あなたのもの。",
+        trust_text: "1台のデバイスだけで使う場合も、同期を選ぶ場合も、Passoはパスワード管理データを見られる相手を最小限にするよう設計されています。",
+        trust_link: "プライバシーへの取り組みを読む",
+        trust1_title: "デバイス上で暗号化",
+        trust1_desc: "パスワード管理データは保存前にローカルで暗号化されます。",
+        trust2_title: "プライベートなiCloud同期",
+        trust2_desc: "有効にすると、暗号化されたデータがあなたのプライベートなiCloudアカウントを通じて同期されます。",
+        trust3_title: "ローカル自動化",
+        trust3_desc: "選択したワークフローやエージェントで、Passoの安全なローカルCLIを利用できます。",
         pricing_eyebrow: "料金プラン",
         pricing_title: "シンプルな料金、安心の体験。",
         pricing_subtitle: "基本機能は永久に無料。PremiumにアップグレードしてiCloud同期を解放。",
@@ -238,7 +283,10 @@ const translations = {
         chip_mac: "macOS ネイティブ",
         chip_browser_extensions: "Safari と Chrome 拡張機能",
         chip_passkeys: "パスキー",
-        chip_cli: "開発者向け CLI"
+        chip_cli: "開発者向け CLI",
+        footer_privacy: "プライバシーポリシー",
+        footer_terms: "利用規約",
+        footer_support: "サポート"
     }
 };
 
@@ -262,7 +310,7 @@ window.updatePricingDisplay = function(lang) {
     }
 };
 
-window.setLanguage = function(lang) {
+window.setLanguage = function(lang, { updateUrl = false } = {}) {
     if (!translations[lang]) return;
     
     document.documentElement.lang = lang;
@@ -280,6 +328,36 @@ window.setLanguage = function(lang) {
             }
         }
     });
+
+    document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+        const key = el.getAttribute('data-i18n-aria');
+        if (translations[lang][key]) {
+            el.setAttribute('aria-label', translations[lang][key]);
+        }
+    });
+
+    const socialMeta = {
+        'meta[property="og:title"]': 'og_title',
+        'meta[property="og:description"]': 'og_description',
+        'meta[name="twitter:title"]': 'og_title',
+        'meta[name="twitter:description"]': 'og_description'
+    };
+    Object.entries(socialMeta).forEach(([selector, key]) => {
+        const meta = document.querySelector(selector);
+        if (meta && translations[lang][key]) {
+            meta.setAttribute('content', translations[lang][key]);
+        }
+    });
+
+    if (updateUrl) {
+        const url = new URL(window.location.href);
+        if (lang === 'en') {
+            url.searchParams.delete('lang');
+        } else {
+            url.searchParams.set('lang', lang);
+        }
+        window.history.replaceState({}, '', url);
+    }
 
     updatePricingDisplay(lang);
 };
@@ -307,6 +385,19 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // Set language first to render texts
     setLanguage(defaultLang);
+
+    const menuToggle = document.querySelector('.menu-toggle');
+    const primaryNav = document.getElementById('primary-nav');
+    if (menuToggle && primaryNav) {
+        menuToggle.addEventListener('click', () => {
+            const isOpen = primaryNav.classList.toggle('is-open');
+            menuToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+        primaryNav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+            primaryNav.classList.remove('is-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+        }));
+    }
 
     // Pricing toggle listeners
     const toggleAnnual = document.getElementById('toggle-annual');

@@ -233,7 +233,7 @@
         <ul>
             <li><strong>Apple iCloud / CloudKit:</strong> if you enable sync, encrypted password manager data is stored in your private iCloud database associated with your Apple account.</li>
             <li><strong>Apple StoreKit / App Store:</strong> used for subscriptions, purchase validation, and restoring purchases.</li>
-            <li><strong>Sentry:</strong> used for crash reporting and diagnostics in the native apps. Passo configures Sentry with default personally identifiable information collection disabled.</li>
+            <li><strong>Sentry:</strong> used for crash reporting, diagnostics, and user-submitted feedback in the native apps. Passo configures Sentry with default personally identifiable information collection disabled.</li>
             <li><strong>Website icon providers or site requests:</strong> when Passo fetches favicons or site icons based on a saved URL or domain, that request may reveal the related domain to the destination service.</li>
         </ul>
         <p>
@@ -246,11 +246,15 @@
         <h2>5. Analytics and Diagnostics</h2>
         <p>
             Passo does not use your password manager contents for advertising. We may collect technical diagnostics, crash information, error messages,
-            and limited usage-related events to understand failures and improve reliability.
+            user-submitted feedback, optional contact email addresses included with feedback, and limited usage-related events to understand failures and improve reliability.
         </p>
         <p>
             Diagnostic data may include device type, operating system version, app version, timestamps, and error context. It should not intentionally
             include your master password, and Passo disables Sentry's default PII collection setting.
+        </p>
+        <p>
+            When you submit feedback from the app, include only information you want to send to us. Passo does not intentionally attach vault items,
+            screenshots, files, logs, clipboard contents, or password manager secrets to feedback reports.
         </p>
     </section>
 
