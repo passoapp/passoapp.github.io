@@ -496,6 +496,8 @@ h2 {
 .mock-icon.star { background: var(--accent-favorite); }
 .mock-icon.key { background: linear-gradient(135deg, var(--credential-start), var(--credential-end)); }
 .mock-icon.card { background: linear-gradient(135deg, var(--identity-start), var(--identity-end)); }
+.mock-icon.env { background: linear-gradient(135deg, #30D158, #10B981); }
+.mock-icon.note { background: linear-gradient(135deg, var(--note-start), var(--note-end)); }
 
 .mock-panel {
     padding: 24px;
@@ -542,6 +544,8 @@ h2 {
 .row-icon.apple { background: #111; }
 .row-icon.github { background: #24292e; }
 .row-icon.bank { background: linear-gradient(135deg, var(--card-start), var(--card-end)); }
+.row-icon.env { background: linear-gradient(135deg, #10B981, #059669); }
+.row-icon.otp { background: linear-gradient(135deg, #F59E0B, #D97706); }
 
 .row-details {
     flex: 1;
@@ -559,6 +563,8 @@ h2 {
 .row-badge.passkey { background: rgba(246, 180, 67, 0.1); color: #c27803; border: 1px solid rgba(246, 180, 67, 0.15); }
 .row-badge.password { background: rgba(73, 140, 240, 0.1); color: #2563eb; border: 1px solid rgba(73, 140, 240, 0.15); }
 .row-badge.card-badge { background: rgba(142, 119, 243, 0.1); color: #6d28d9; border: 1px solid rgba(142, 119, 243, 0.15); }
+.row-badge.env { background: rgba(16, 185, 129, 0.1); color: #059669; border: 1px solid rgba(16, 185, 129, 0.15); }
+.row-badge.otp { background: rgba(245, 158, 11, 0.1); color: #d97706; border: 1px solid rgba(245, 158, 11, 0.15); }
 
 /* Floating Phone - iOS mockup matching light app */
 .mock-phone {
@@ -805,20 +811,62 @@ h2 {
 }
 
 .feature-icon {
-    width: 52px; height: 52px;
-    border-radius: var(--radius-md);
+    width: 48px; height: 48px;
+    border-radius: 12px;
     display: flex; align-items: center; justify-content: center;
     margin-bottom: 20px;
+    position: relative;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.feature-icon svg { width: 26px; height: 26px; }
+.feature-icon svg {
+    width: 24px; height: 24px;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.12));
+}
 
-/* Feature Icons mapped to App icon gradients */
-.secure-bg { color: #FFFFFF; background: linear-gradient(135deg, var(--credential-start), var(--credential-end)); }
-.sync-bg { color: #FFFFFF; background: linear-gradient(135deg, var(--card-start), var(--card-end)); }
-.import-bg { color: #FFFFFF; background: linear-gradient(135deg, var(--identity-start), var(--identity-end)); }
-.web-bg { color: #FFFFFF; background: linear-gradient(135deg, var(--note-start), var(--note-end)); }
-.cli-bg { color: var(--cli-icon-fg); background: var(--cli-icon-bg); }
+/* Feature Icons mapped exactly to iOS Settings / Grinder gradients */
+.secure-bg {
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #FFA624 0%, #FF851A 100%);
+    box-shadow: 0 4px 14px rgba(255, 133, 26, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.4);
+}
+
+.sync-bg {
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #4FC4FF 0%, #1A8CFF 100%);
+    box-shadow: 0 4px 14px rgba(26, 140, 255, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.4);
+}
+
+.env-bg {
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #53D28F 0%, #28AFC4 100%);
+    box-shadow: 0 4px 14px rgba(40, 175, 196, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.4);
+}
+
+.otp-bg {
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #FF9500 0%, #FF5E3A 100%);
+    box-shadow: 0 4px 14px rgba(255, 94, 58, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.4);
+}
+
+.web-bg {
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #00C7BE 0%, #0A84FF 100%);
+    box-shadow: 0 4px 14px rgba(10, 132, 255, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.4);
+}
+
+.cli-bg {
+    color: #53D28F;
+    background: linear-gradient(135deg, #2C2C2E 0%, #18181B 100%);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35), inset 0 1px 1px rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.import-bg {
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #AF52DE 0%, #5856D6 100%);
+    box-shadow: 0 4px 14px rgba(88, 86, 214, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.4);
+}
 
 .feature-card h3 {
     font-size: 20px; margin-bottom: 12px; font-weight: 700; color: var(--primary);
