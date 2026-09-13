@@ -12,6 +12,7 @@
     <link rel="alternate" hreflang="zh" href="https://getpasso.xyz/?lang=zh">
     <link rel="alternate" hreflang="zh-Hant" href="https://getpasso.xyz/?lang=zh-Hant">
     <link rel="alternate" hreflang="ja" href="https://getpasso.xyz/?lang=ja">
+    <link rel="alternate" hreflang="es" href="https://getpasso.xyz/?lang=es">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
@@ -23,6 +24,7 @@
     <meta property="og:locale:alternate" content="zh_CN">
     <meta property="og:locale:alternate" content="zh_TW">
     <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="es_ES">
     <meta property="og:image" content="https://getpasso.xyz/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -43,7 +45,7 @@
                 "name": "Passo",
                 "operatingSystem": "iOS, macOS",
                 "applicationCategory": "SecurityApplication",
-                "inLanguage": ["en", "zh-Hans", "zh-Hant", "ja"],
+                "inLanguage": ["en", "zh-Hans", "zh-Hant", "ja", "es"],
                 "description": "Passo is a local-first, agent-friendly password manager for iPhone and Mac with encrypted vaults, private iCloud sync, passkeys, 2FA authenticator, developer environments, and a secure local CLI.",
                 "url": "https://getpasso.xyz",
                 "author": {
@@ -55,7 +57,7 @@
                 "@type": "WebSite",
                 "name": "Passo",
                 "url": "https://getpasso.xyz",
-                "inLanguage": ["en", "zh-Hans", "zh-Hant", "ja"]
+                "inLanguage": ["en", "zh-Hans", "zh-Hant", "ja", "es"]
             }
         ]
     }
@@ -101,6 +103,7 @@
                         <option value="zh">中文</option>
                         <option value="zh-Hant">繁體中文</option>
                         <option value="ja">日本語</option>
+                        <option value="es">Español</option>
                     </select>
                 </div>
                 <a class="button button-glass header-cta" href="#download" data-i18n="cta_get">Get Passo</a>
@@ -163,6 +166,9 @@
                                 <div class="mock-item" data-i18n="mock_cards">
                                     <div class="mock-icon card"></div> Cards
                                 </div>
+                                <div class="mock-item" data-i18n="mock_identities">
+                                    <div class="mock-icon identity"></div> Identities
+                                </div>
                                 <div class="mock-item" data-i18n="mock_envs">
                                     <div class="mock-icon env"></div> Environments
                                 </div>
@@ -188,9 +194,9 @@
                                         <div class="row-icon github">G</div>
                                         <div class="row-details">
                                             <strong>GitHub</strong>
-                                            <span>github.com</span>
+                                            <span>alex · <span class="otp-digits">582 914</span></span>
                                         </div>
-                                        <div class="row-badge password" data-i18n="badge_password">Password</div>
+                                        <div class="row-badge otp" data-i18n="badge_totp">2FA Code</div>
                                     </div>
                                     <div class="mock-row">
                                         <div class="row-icon env">E</div>
@@ -199,6 +205,14 @@
                                             <span>12 variables · Encrypted</span>
                                         </div>
                                         <div class="row-badge env" data-i18n="badge_env">Environment</div>
+                                    </div>
+                                    <div class="mock-row">
+                                        <div class="row-icon identity">ID</div>
+                                        <div class="row-details">
+                                            <strong>Passport</strong>
+                                            <span>alex · Exp 2034</span>
+                                        </div>
+                                        <div class="row-badge identity" data-i18n="badge_identity">Identity</div>
                                     </div>
                                     <div class="mock-row">
                                         <div class="row-icon bank">B</div>
@@ -214,32 +228,59 @@
                     </div>
                     </div>
 
-                    <div class="hero-phone-wrap stagger-fade-in" style="transition-delay: 0.3s">
-                        <div class="mock-phone">
-                            <div class="phone-notch"></div>
-                            <div class="phone-screen">
-                                <div class="phone-header">
-                                    <div class="phone-title" data-i18n="mock_fav">Favorites</div>
-                                    <div class="phone-status-dot"></div>
+                    <div class="stagger-fade-in mock-phone-wrapper" style="transition-delay: 0.3s;">
+                        <div class="mock-phone floating">
+                            <div class="mock-phone-screen">
+                                <div class="phone-status-bar">
+                                    <span class="phone-time">09:41</span>
+                                    <div class="phone-island"></div>
+                                    <div class="phone-status-icons">
+                                        <svg width="13" height="9" viewBox="0 0 14 10" fill="currentColor"><path d="M1 8h2v2H1V8zm3-2h2v4H4V6zm3-3h2v7H7V3zm3-3h2v10h-2V0z"/></svg>
+                                        <svg width="11" height="9" viewBox="0 0 12 10" fill="currentColor"><path d="M6 2C3.8 2 1.8 2.9.4 4.4L6 10l5.6-5.6C10.2 2.9 8.2 2 6 2zm0-2C2.7 0 0 1.3 0 1.3l1 1.2S3.3 1.5 6 1.5s5 1 5 1l1-1.2S9.3 0 6 0z"/></svg>
+                                        <svg width="16" height="9" viewBox="0 0 22 11" fill="currentColor"><rect x="0.5" y="0.5" width="18" height="10" rx="3" fill="none" stroke="currentColor"/><rect x="2" y="2" width="12" height="7" rx="1.5"/><path d="M20 3.5v4a1.5 1.5 0 0 0 1.5-1.5v-1A1.5 1.5 0 0 0 20 3.5z"/></svg>
+                                    </div>
                                 </div>
-                                <div class="phone-content">
-                                    <div class="phone-card p-card-1">
-                                        <div class="row-icon github">GH</div>
+                                <div class="phone-header">
+                                    <h2 class="phone-title" data-i18n="phone_fav">Favorites</h2>
+                                </div>
+                                <div class="phone-search glass-input" data-i18n="phone_search">
+                                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
+                                    Search...
+                                </div>
+                                <div class="phone-group">
+                                    <div class="phone-row">
+                                        <div class="row-icon github">G</div>
                                         <div class="row-details">
                                             <strong>GitHub</strong>
-                                            <span>passkey · alex@company.com</span>
+                                            <span>alex · <span class="otp-digits">582 914</span></span>
                                         </div>
-                                        <div class="row-badge passkey" data-i18n="badge_passkey">Passkey</div>
+                                        <div class="row-badge otp">2FA</div>
                                     </div>
-                                    <div class="phone-card p-card-2">
-                                        <div class="row-icon apple"></div>
+                                    <div class="phone-row">
+                                        <div class="row-icon apple">A</div>
                                         <div class="row-details">
                                             <strong>Apple ID</strong>
-                                            <span>passkey · alex@icloud.com</span>
+                                            <span>apple.com</span>
                                         </div>
                                         <div class="row-badge passkey" data-i18n="badge_passkey">Passkey</div>
                                     </div>
-                                    <div class="phone-card p-card-3">
+                                    <div class="phone-row">
+                                        <div class="row-icon env">E</div>
+                                        <div class="row-details">
+                                            <strong>.env.production</strong>
+                                            <span>12 variables</span>
+                                        </div>
+                                        <div class="row-badge env">Env</div>
+                                    </div>
+                                    <div class="phone-row">
+                                        <div class="row-icon identity">ID</div>
+                                        <div class="row-details">
+                                            <strong>Passport</strong>
+                                            <span>Alex · Exp 2034</span>
+                                        </div>
+                                        <div class="row-badge identity" data-i18n="badge_identity">Identity</div>
+                                    </div>
+                                    <div class="phone-row">
                                         <div class="row-icon bank">B</div>
                                         <div class="row-details">
                                             <strong>Chase Visa</strong>
@@ -248,7 +289,23 @@
                                         <div class="row-badge card-badge" data-i18n="badge_card">Card</div>
                                     </div>
                                 </div>
+                                <div class="phone-tabbar-pill">
+                                    <div class="phone-tab">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                                        <span data-i18n="tab_passwords">Vault</span>
+                                    </div>
+                                    <div class="phone-tab active">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                        <span data-i18n="tab_fav">Favorites</span>
+                                    </div>
+                                    <div class="phone-tab">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                                        <span data-i18n="tab_settings">Settings</span>
+                                    </div>
+                                </div>
+                                <div class="phone-home-indicator"></div>
                             </div>
+                            <div class="phone-glow"></div>
                         </div>
                     </div>
                 </div>
@@ -311,6 +368,17 @@
                         <p data-i18n="feat6_desc">Manage your vault and inject secrets directly from the terminal with a fast, secure macOS CLI tool.</p>
                     </article>
                     <article class="feature-card glass-panel interactive-card stagger-fade-in" style="transition-delay: 0.47s">
+                        <div class="feature-icon history-bg">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                                <path d="M3 3v5h5"/>
+                                <path d="M12 7v5l4 2"/>
+                            </svg>
+                        </div>
+                        <h3 data-i18n="feat8_title">Version History &amp; Rollback</h3>
+                        <p data-i18n="feat8_desc">Track up to 100 historical snapshots per item with visual field diffs and one-click restoration.</p>
+                    </article>
+                    <article class="feature-card glass-panel interactive-card stagger-fade-in" style="transition-delay: 0.54s">
                         <div class="feature-icon import-bg">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C12.5523 2 13 2.44772 13 3V11.5858L15.2929 9.29289C15.6834 8.90237 16.3166 8.90237 16.7071 9.29289C17.0976 9.68342 17.0976 10.3166 16.7071 10.7071L12.7071 14.7071C12.3166 15.0976 11.6834 15.0976 11.2929 14.7071L7.29289 10.7071C6.90237 10.3166 6.90237 9.68342 7.29289 9.29289C7.68342 8.90237 8.31658 8.90237 8.70711 9.29289L11 11.5858V3C11 2.44772 11.4477 2 12 2ZM5 16C5.55228 16 6 16.4477 6 17V18C6 18.5523 6.44772 19 7 19H17C17.5523 19 18 18.5523 18 18V17C18 16.4477 18.4477 16 19 16C19.5523 16 20 16.4477 20 17V18C20 19.6569 18.6569 21 17 21H7C5.34315 21 4 19.6569 4 18V17C4 16.4477 4.44772 16 5 16Z"/></svg>
                         </div>
@@ -376,7 +444,7 @@
                             </p>
                         </div>
                         <ul class="feature-list">
-                            <li class="feature-item"><span class="feat-check">✓</span> <span data-i18n="feat_limit">Up to 50 items (passwords, passkeys, notes &amp; environments)</span></li>
+                            <li class="feature-item"><span class="feat-check">✓</span> <span data-i18n="feat_limit">Up to 50 items (passwords, passkeys, IDs, cards &amp; environments)</span></li>
                             <li class="feature-item"><span class="feat-check">✓</span> <span data-i18n="feat_biometric">Face ID &amp; Touch ID unlock</span></li>
                             <li class="feature-item"><span class="feat-check">✓</span> <span data-i18n="feat_import">Import from 1Password, Bitwarden &amp; more</span></li>
                             <li class="feature-item"><span class="feat-check">✓</span> <span data-i18n="feat_autofill">Safari &amp; Chrome autofill with 2FA</span></li>
@@ -405,6 +473,7 @@
                             <li class="feature-item"><span class="feat-check feat-check-light">✓</span> <span data-i18n="feat_all_free">Everything in Free</span></li>
                             <li class="feature-item"><span class="feat-check feat-check-light">✓</span> <span data-i18n="feat_unlimited_items">Unlimited vault items</span></li>
                             <li class="feature-item"><span class="feat-check feat-check-light">✓</span> <span data-i18n="feat_sync">iCloud sync, end-to-end encrypted</span></li>
+                            <li class="feature-item"><span class="feat-check feat-check-light">✓</span> <span data-i18n="feat_history_pro">Item version history &amp; rollback</span></li>
                             <li class="feature-item"><span class="feat-check feat-check-light">✓</span> <span data-i18n="feat_multidevice">iPhone, iPad &amp; Mac, always in sync</span></li>
                             <li class="feature-item"><span class="feat-check feat-check-light">✓</span> <span data-i18n="feat_priority">Priority support</span></li>
                         </ul>
@@ -432,12 +501,13 @@
                         <a class="button button-glass" href="#" data-store-link="chrome" data-i18n="cta_dl_chrome">Add Chrome Extension</a>
                     </div>
                     <div class="platform-row stagger-fade-in" style="margin-top: 32px; transition-delay: 0.3s">
-                        <div class="platform-chip glass-badge" data-i18n="chip_ios">iOS &amp; iPadOS</div>
+                        <div class="platform-chip glass-badge" data-i18n="chip_ios">iOS &amp; iPadOS (Split View)</div>
                         <div class="platform-chip glass-badge" data-i18n="chip_mac">macOS Native</div>
                         <div class="platform-chip glass-badge" data-i18n="chip_browser_extensions">Safari &amp; Chrome Extensions</div>
                         <div class="platform-chip glass-badge" data-i18n="chip_passkeys">Passkeys &amp; 2FA</div>
+                        <div class="platform-chip glass-badge" data-i18n="chip_history">Version History</div>
                         <div class="platform-chip glass-badge" data-i18n="chip_env">Developer Environments</div>
-                        <div class="platform-chip glass-badge" data-i18n="chip_cli">Developer CLI</div>
+                        <div class="platform-chip glass-badge" data-i18n="chip_cli">Developer CLI &amp; Agent Skills</div>
                     </div>
                 </div>
             </div>

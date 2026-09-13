@@ -453,7 +453,7 @@ h2 {
 .mock-body {
     display: grid;
     grid-template-columns: 160px minmax(0, 1fr);
-    height: 380px;
+    min-height: 420px;
 }
 
 .mock-sidebar {
@@ -496,6 +496,7 @@ h2 {
 .mock-icon.star { background: var(--accent-favorite); }
 .mock-icon.key { background: linear-gradient(135deg, var(--credential-start), var(--credential-end)); }
 .mock-icon.card { background: linear-gradient(135deg, var(--identity-start), var(--identity-end)); }
+.mock-icon.identity { background: linear-gradient(135deg, #6366F1, #4338CA); }
 .mock-icon.env { background: linear-gradient(135deg, #30D158, #10B981); }
 .mock-icon.note { background: linear-gradient(135deg, var(--note-start), var(--note-end)); }
 
@@ -546,12 +547,19 @@ h2 {
 .row-icon.bank { background: linear-gradient(135deg, var(--card-start), var(--card-end)); }
 .row-icon.env { background: linear-gradient(135deg, #10B981, #059669); }
 .row-icon.otp { background: linear-gradient(135deg, #F59E0B, #D97706); }
+.row-icon.identity { background: linear-gradient(135deg, #6366F1, #4338CA); }
 
 .row-details {
     flex: 1;
 }
 .row-details strong { display: block; font-size: 14px; margin-bottom: 2px; color: var(--primary); }
 .row-details span { font-size: 12px; color: var(--secondary); font-variant-numeric: tabular-nums; }
+.otp-digits {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: var(--primary);
+}
 
 .row-badge {
     padding: 4px 10px;
@@ -565,150 +573,243 @@ h2 {
 .row-badge.card-badge { background: rgba(142, 119, 243, 0.1); color: #6d28d9; border: 1px solid rgba(142, 119, 243, 0.15); }
 .row-badge.env { background: rgba(16, 185, 129, 0.1); color: #059669; border: 1px solid rgba(16, 185, 129, 0.15); }
 .row-badge.otp { background: rgba(245, 158, 11, 0.1); color: #d97706; border: 1px solid rgba(245, 158, 11, 0.15); }
+.row-badge.identity { background: rgba(99, 102, 241, 0.1); color: #4f46e5; border: 1px solid rgba(99, 102, 241, 0.15); }
 
-/* Floating Phone - iOS mockup matching light app */
+/* Floating Phone - iOS mockup matching native app */
 .mock-phone {
     position: absolute;
-    right: 5%; bottom: -5%;
-    width: 260px;
-    height: 520px;
-    padding: 8px;
+    right: 4%;
+    bottom: -6px;
+    width: 242px;
+    height: 428px;
+    padding: 7px;
     z-index: 10;
-    transform: rotateY(-15deg) rotateX(10deg);
+    transform: rotateY(-13deg) rotateX(7deg);
     animation: float 6s ease-in-out infinite;
-    background: #000000;
+    background: #0D0F12;
     border: 3px solid #2d2d2d;
-    border-radius: 40px;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+    border-radius: 38px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.14), 0 0 0 1px rgba(255, 255, 255, 0.08);
 }
 
 @keyframes float {
-    0% { transform: translateY(0px) rotateY(-15deg) rotateX(10deg); }
-    50% { transform: translateY(-20px) rotateY(-12deg) rotateX(12deg); }
-    100% { transform: translateY(0px) rotateY(-15deg) rotateX(10deg); }
-}
-
-.mock-phone-notch {
-    position: absolute;
-    top: 8px; left: 50%;
-    transform: translateX(-50%);
-    width: 80px; height: 18px;
-    background: #000;
-    border-bottom-left-radius: 10px;
-    border-bottom-right-radius: 10px;
-    z-index: 20;
+    0% { transform: translateY(0px) rotateY(-13deg) rotateX(7deg); }
+    50% { transform: translateY(-14px) rotateY(-10deg) rotateX(9deg); }
+    100% { transform: translateY(0px) rotateY(-13deg) rotateX(7deg); }
 }
 
 .mock-phone-screen {
-    width: 100%; height: 100%;
+    width: 100%;
+    height: 100%;
     background: var(--bg-shell);
-    border-radius: 32px;
-    padding: 60px 20px 20px;
+    border-radius: 31px;
+    padding: 8px 10px 6px;
     position: relative;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.phone-status-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2px 6px 0;
+    height: 22px;
+    margin-bottom: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--primary);
+    position: relative;
+    z-index: 10;
+}
+
+.phone-time {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    width: 38px;
+    line-height: 1;
+}
+
+.phone-island {
+    width: 66px;
+    height: 18px;
+    background: #000000;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.phone-status-icons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 4px;
+    color: var(--primary);
+    width: 38px;
 }
 
 .phone-header {
-    text-align: center;
+    text-align: left;
+    padding: 2px 4px 0;
 }
-.phone-header h2 { font-size: 22px; margin-top: 12px; color: var(--primary); font-weight: 700; }
 
-.pill-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 6px 14px;
-    background: #FFFFFF;
-    border: 1px solid var(--divider);
-    border-radius: var(--radius-pill);
-    font-size: 12px;
-    font-weight: 600;
+.phone-header .phone-title {
+    font-size: 19px;
+    margin: 0;
     color: var(--primary);
-    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+    font-weight: 700;
+    letter-spacing: -0.02em;
 }
 
-.lock-icon {
-    width: 6px; height: 6px;
-    background: #10b981;
-    border-radius: 50%;
+.mock-phone .phone-search {
+    display: flex;
+    align-items: center;
+    padding: 6px 10px;
+    font-size: 11px;
+    margin: 6px 0 8px;
+    gap: 6px;
+    border-radius: 9px;
+    width: 100%;
+    box-sizing: border-box;
+    background: var(--inset);
+    border: 1px solid var(--divider);
+    color: var(--text-muted);
 }
 
-.phone-stack {
-    margin-top: 30px;
-    display: flex; flex-direction: column; gap: 12px;
+.mock-phone .phone-search svg {
+    width: 11px;
+    height: 11px;
+    flex-shrink: 0;
 }
 
-.phone-card {
+/* Grouped List Container (Native iOS Inset Grouped style) */
+.phone-group {
     background: #FFFFFF;
     border: 1px solid var(--divider);
-    border-radius: var(--radius-md);
-    padding: 16px;
-    display: flex; align-items: center; gap: 12px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.01);
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
 }
 
-
-
-.phone-glow {
-    position: absolute;
-    bottom: -20px; right: -20px;
-    width: 150px; height: 150px;
-    background: rgba(0, 136, 255, 0.1);
-    filter: blur(50px);
-    z-index: -1;
-    border-radius: 50%;
-}
-
-/* Compact overrides for the phone mockup content to fit beautifully */
-.mock-phone .mock-phone-screen {
-    padding: 42px 12px 12px;
-}
-.mock-phone .phone-search {
-    padding: 8px 12px;
-    font-size: 11px;
-    margin-top: 12px;
-    margin-bottom: 16px;
-    gap: 6px;
-    border-radius: 10px;
-    width: 100%;
-}
-.mock-phone .phone-search svg {
-    width: 12px;
-    height: 12px;
-}
-.mock-phone .phone-card {
-    padding: 10px 12px;
+.phone-row {
+    padding: 7px 9px;
+    display: flex;
+    align-items: center;
     gap: 8px;
     text-align: left;
+    border-bottom: 1px solid var(--divider);
 }
-.mock-phone .row-icon {
-    width: 28px;
-    height: 28px;
-    flex: 0 0 28px; /* Override flex-basis for mobile (Safari bug fix) */
-    font-size: 12px;
+
+.phone-row:last-child {
+    border-bottom: none;
+}
+
+.phone-row .row-icon {
+    width: 26px;
+    height: 26px;
+    flex: 0 0 26px;
+    font-size: 11px;
     border-radius: 6px;
 }
-.mock-phone .row-details {
-    min-width: 0; /* Enable flex child text truncation */
+
+.phone-row .row-details {
+    min-width: 0;
+    flex: 1;
 }
-.mock-phone .row-details strong {
-    font-size: 12px;
+
+.phone-row .row-details strong {
+    font-size: 11.5px;
     margin-bottom: 0px;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
+    display: block;
+    color: var(--primary);
+    line-height: 1.25;
 }
-.mock-phone .row-details span {
-    font-size: 10px;
+
+.phone-row .row-details > span {
+    font-size: 9.5px;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
     display: block;
+    color: var(--secondary);
+    line-height: 1.25;
 }
-.mock-phone .row-badge {
-    padding: 2px 6px;
-    font-size: 9px;
+
+.phone-row .otp-digits {
+    display: inline;
+}
+
+.phone-row .row-badge {
+    padding: 2px 5px;
+    font-size: 8.5px;
     border-radius: 4px;
+    flex-shrink: 0;
+}
+
+/* Floating Tab Bar Pill (Native Passo iOS UI) */
+.phone-tabbar-pill {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 4px 8px;
+    border: 1px solid var(--divider);
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: var(--radius-pill);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    margin-bottom: 2px;
+}
+
+.phone-tab {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+    font-size: 8px;
+    font-weight: 500;
+    color: var(--text-muted);
+    padding: 2px 8px;
+    border-radius: var(--radius-pill);
+}
+
+.phone-tab.active {
+    color: var(--tertiary);
+    font-weight: 700;
+    background: rgba(0, 136, 255, 0.08);
+}
+
+.phone-tab svg {
+    width: 14px;
+    height: 14px;
+}
+
+.phone-home-indicator {
+    width: 72px;
+    height: 3.5px;
+    background: var(--primary);
+    opacity: 0.22;
+    border-radius: 2px;
+    margin: 4px auto 1px;
+    flex-shrink: 0;
+}
+
+.phone-glow {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    width: 150px;
+    height: 150px;
+    background: rgba(0, 136, 255, 0.1);
+    filter: blur(50px);
+    z-index: -1;
+    border-radius: 50%;
 }
 
 /* Features Section (Light shell background to create alternating section layout) */
@@ -862,10 +963,16 @@ h2 {
     border: 1px solid rgba(255, 255, 255, 0.12);
 }
 
-.import-bg {
+.history-bg {
     color: #FFFFFF;
     background: linear-gradient(135deg, #AF52DE 0%, #5856D6 100%);
     box-shadow: 0 4px 14px rgba(88, 86, 214, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.4);
+}
+
+.import-bg {
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #32ADE6 0%, #007AFF 100%);
+    box-shadow: 0 4px 14px rgba(0, 122, 255, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.4);
 }
 
 .feature-card h3 {
@@ -1431,12 +1538,16 @@ h2 {
     .mock-item.active,
     .mock-row,
     .pill-badge,
-    .phone-card {
-        background: #2A3038;
+    .phone-group {
+        background: #252A32;
     }
 
     .mock-phone-screen {
         background: #1A1E24;
+    }
+
+    .phone-tabbar-pill {
+        background: rgba(32, 36, 43, 0.88);
     }
 
     .pricing-card-premium {
@@ -1461,6 +1572,8 @@ h2 {
     .row-badge.passkey { color: #F6C65B; }
     .row-badge.password { color: #77B7FF; }
     .row-badge.card-badge { color: #B9A6FF; }
+    .row-badge.identity { color: #A5B4FC; }
+    .row-badge.otp { color: #FBBF24; }
 
     .cli-bg {
         box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
