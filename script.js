@@ -101,9 +101,7 @@ const translations = {
         feat_all_free: "Everything in Free",
         feat_unlimited_items: "Unlimited vault items",
         feat_sync: "iCloud sync, end-to-end encrypted",
-        feat_history_pro: "Item version history & rollback",
         feat_multidevice: "iPhone, iPad & Mac, always in sync",
-        feat_priority: "Priority support",
         plan_premium_cta: "Start 1-Month Free Trial",
         pricing_footnote: "Subscriptions managed by Apple. Cancel anytime in App Store.",
         plan_premium_period_annual: "/year",
@@ -215,9 +213,7 @@ const translations = {
         feat_all_free: "包含免费版所有功能",
         feat_unlimited_items: "无限制的项目存储数量",
         feat_sync: "端到端加密的 iCloud 同步",
-        feat_history_pro: "项目修改历史记录与字段级对比回滚",
         feat_multidevice: "iPhone、iPad 与 Mac 实时同步",
-        feat_priority: "优先技术支持",
         plan_premium_cta: "开始 1 个月免费试用",
         pricing_footnote: "订阅服务由 Apple 管理。可随时在 App Store 中取消。",
         plan_premium_period_annual: "/年",
@@ -329,9 +325,7 @@ const translations = {
         feat_all_free: "包含免費版所有功能",
         feat_unlimited_items: "無限制的項目儲存數量",
         feat_sync: "端到端加密的 iCloud 同步",
-        feat_history_pro: "項目修改歷史紀錄與欄位級比對還原",
         feat_multidevice: "iPhone、iPad 與 Mac 即時同步",
-        feat_priority: "優先技術支援",
         plan_premium_cta: "開始 1 個月免費試用",
         pricing_footnote: "訂閱服務由 Apple 管理。可隨時在 App Store 中取消。",
         plan_premium_period_annual: "/年",
@@ -443,9 +437,7 @@ const translations = {
         feat_all_free: "無料版の全機能を含みます",
         feat_unlimited_items: "無制限のアイテム保存",
         feat_sync: "エンドツーエンドで暗号化されたiCloud同期",
-        feat_history_pro: "変更履歴の追跡とフィールド単位の復元",
         feat_multidevice: "iPhone、iPad、Macで常に最新の同期",
-        feat_priority: "優先カスタマーサポート",
         plan_premium_cta: "1ヶ月無料トライアルを開始",
         pricing_footnote: "サブスクリプションはAppleによって管理されます。いつでも設定からキャンセル可能です。",
         plan_premium_period_annual: "/年",
@@ -557,9 +549,7 @@ const translations = {
         feat_all_free: "Todo lo incluido en Gratis",
         feat_unlimited_items: "Elementos ilimitados en la bóveda",
         feat_sync: "Sincronización iCloud cifrada de extremo a extremo",
-        feat_history_pro: "Historial de versiones con diff visual y restauración",
         feat_multidevice: "iPhone, iPad y Mac siempre sincronizados",
-        feat_priority: "Soporte prioritario",
         plan_premium_cta: "Comenzar prueba gratis de 1 mes",
         pricing_footnote: "Suscripciones gestionadas por Apple. Cancela en cualquier momento en el App Store.",
         plan_premium_period_annual: "/año",
@@ -584,8 +574,239 @@ const translations = {
     }
 };
 
+const extraTranslations = {
+    en: {
+        lang_label: "Language",
+        feat7_link: "1Password migration guide →",
+        footer_migrate_1p: "Switch from 1Password",
+        m1p_title: "Migrate from 1Password to Passo | Local-First Password Manager",
+        m1p_description: "Move from 1Password to Passo on iPhone, iPad, and Mac. Encrypted on-device with Master Password and biometrics, local backups, optional private iCloud sync, and direct .1pux import.",
+        m1p_og_title: "Migrate from 1Password to Passo | Local-First Password Manager",
+        m1p_og_description: "Move to Passo on iPhone, iPad, and Mac—encrypted locally with no Passo vault servers and direct .1pux import.",
+        m1p_back: "&larr; Back to Passo",
+        m1p_eyebrow: "<span class=\"pulse-dot\"></span> 1Password Migration",
+        m1p_hero_title: "Move from 1Password to a <span class=\"text-gradient\">local-first vault.</span>",
+        m1p_hero_text: "For iPhone, iPad, and Mac. Encrypted on your device with no Passo vault servers, and direct <code>.1pux</code> import.",
+        m1p_hero_dl: "Download Passo",
+        m1p_hero_jump: "See 3-step guide",
+        m1p_arch_eyebrow: "Security architecture",
+        m1p_arch_title: "No central server to target.",
+        m1p_diag_aria: "Architecture diagram comparing cloud password managers with Passo local-first encryption",
+        m1p_diag_cloud_label: "Cloud model",
+        m1p_diag_device: "Your Device",
+        m1p_diag_cloud_client: "Signs in to vendor backend",
+        m1p_diag_vendor_dir: "User directory &amp; emails",
+        m1p_diag_vendor_auth: "Auth / SRP &amp; recovery tokens",
+        m1p_diag_vendor_vault: "Hosted cloud vault",
+        m1p_diag_passo_label: "Passo",
+        m1p_diag_bypass: "No Passo Servers",
+        m1p_diag_local: "Encrypted on Device",
+        m1p_diag_local_sub: "Master Password + Face ID / Touch ID",
+        m1p_diag_e2e: "E2E Encrypted",
+        m1p_diag_backup: "Local .passdata",
+        m1p_diag_backup_sub: "Encrypted backups",
+        m1p_diag_icloud: "Private iCloud",
+        m1p_diag_icloud_sub: "Optional sync (Pro)",
+        m1p_steps_eyebrow: "3-step migration",
+        m1p_steps_title: "Import locally from .1pux.",
+        m1p_step1_title: "Export .1pux",
+        m1p_step1_copy: "In 1Password desktop: <strong>File &rarr; Export &rarr; 1PUX (<code>.1pux</code>)</strong>. Exporting leaves your 1Password data untouched; AirDrop it if importing on iPhone or iPad.",
+        m1p_step2_title: "Import in Passo",
+        m1p_step2_copy: "Open <strong>Settings &rarr; Data &rarr; Import &rarr; 1Password</strong> and pick your <code>.1pux</code> file. Your entire vault imports locally for free.",
+        m1p_step3_title: "Clean up &amp; enable",
+        m1p_step3_copy: "Delete the unencrypted <code>.1pux</code> file, empty Trash, and turn on <strong>Passo AutoFill</strong> in System Settings and Safari or Chrome.",
+        m1p_footnote: "Imports logins, 2FA (TOTP), cards, notes, identities, SSH keys, and tags (passkeys &amp; attachments aren't transferred in <code>.1pux</code>). Full vault import is free; Passo Pro adds unlimited new items &amp; iCloud sync.",
+        m1p_cta_title: "Ready to switch?",
+        m1p_cta_dl: "Download for Mac &amp; iOS"
+    },
+    zh: {
+        lang_label: "语言",
+        feat7_link: "查看 1Password 迁移指南 →",
+        footer_migrate_1p: "从 1Password 迁移",
+        m1p_title: "从 1Password 迁移到 Passo | 本地优先密码管理器",
+        m1p_description: "在 iPhone、iPad 与 Mac 上从 1Password 迁移到 Passo。设备本地加密、主密码与生物识别解锁、本地备份、可选私有 iCloud 同步，支持直接导入 .1pux。",
+        m1p_og_title: "从 1Password 迁移到 Passo | 本地优先密码管理器",
+        m1p_og_description: "支持 iPhone、iPad 与 Mac。本地加密、无 Passo 密码库服务器，直接导入 .1pux。",
+        m1p_back: "&larr; 返回 Passo 首页",
+        m1p_eyebrow: "<span class=\"pulse-dot\"></span> 1Password 迁移",
+        m1p_hero_title: "从 1Password 迁移到<br><span class=\"text-gradient\">本地优先的密码库。</span>",
+        m1p_hero_text: "适用于 iPhone、iPad 与 Mac。设备本地加密，不设 Passo 密码库服务器，支持 <code>.1pux</code> 直接导入。",
+        m1p_hero_dl: "下载 Passo",
+        m1p_hero_jump: "查看 3 步迁移",
+        m1p_arch_eyebrow: "安全架构",
+        m1p_arch_title: "不设可供攻击的中心服务器。",
+        m1p_diag_aria: "对比云端密码管理器与 Passo 本地优先加密架构的示意图",
+        m1p_diag_cloud_label: "传统云端",
+        m1p_diag_device: "你的设备",
+        m1p_diag_cloud_client: "连接并登录厂商后端",
+        m1p_diag_vendor_dir: "用户目录与邮箱",
+        m1p_diag_vendor_auth: "鉴权 / SRP 与恢复令牌",
+        m1p_diag_vendor_vault: "托管云端密码库",
+        m1p_diag_passo_label: "Passo",
+        m1p_diag_bypass: "无 Passo 服务器",
+        m1p_diag_local: "设备本地加密",
+        m1p_diag_local_sub: "主密码 + Face ID / Touch ID",
+        m1p_diag_e2e: "端到端加密",
+        m1p_diag_backup: "本地 .passdata",
+        m1p_diag_backup_sub: "加密自动备份",
+        m1p_diag_icloud: "私有 iCloud",
+        m1p_diag_icloud_sub: "可选同步 (Pro)",
+        m1p_steps_eyebrow: "3 步迁移",
+        m1p_steps_title: "本地导入 .1pux。",
+        m1p_step1_title: "导出 .1pux",
+        m1p_step1_copy: "在 1Password 桌面端点击 <strong>文件 &rarr; 导出 &rarr; 1PUX (<code>.1pux</code>)</strong>。导出不影响原密码库；若用 iPhone/iPad 导入，先隔空投送过去。",
+        m1p_step2_title: "在 Passo 导入",
+        m1p_step2_copy: "打开 <strong>设置 &rarr; 数据 &rarr; 导入 &rarr; 1Password</strong>，选择 <code>.1pux</code> 文件，全量免费本地导入。",
+        m1p_step3_title: "清理并启用",
+        m1p_step3_copy: "删除未加密的 <code>.1pux</code> 并清空废纸篓，随后在系统设置与 Safari/Chrome 中开启 <strong>Passo 自动填充</strong>。",
+        m1p_footnote: "支持登录、2FA (TOTP)、银行卡、笔记、证件、SSH 密钥与标签（Passkeys 与附件不随 <code>.1pux</code> 迁入）。全量导入免费，Passo Pro 解锁无限新建项目与 iCloud 同步。",
+        m1p_cta_title: "准备好迁移了吗？",
+        m1p_cta_dl: "下载 Mac / iOS 版"
+    },
+    "zh-Hant": {
+        lang_label: "語言",
+        feat7_link: "查看 1Password 遷移指南 →",
+        footer_migrate_1p: "從 1Password 遷移",
+        m1p_title: "從 1Password 遷移至 Passo | 本地優先密碼管理器",
+        m1p_description: "在 iPhone、iPad 與 Mac 上從 1Password 遷移至 Passo。裝置本地加密、主密碼與生物辨識解鎖、本地備份、可選私有 iCloud 同步，支援直接匯入 .1pux。",
+        m1p_og_title: "從 1Password 遷移至 Passo | 本地優先密碼管理器",
+        m1p_og_description: "支援 iPhone、iPad 與 Mac。本地加密、無 Passo 保管庫伺服器，直接匯入 .1pux。",
+        m1p_back: "&larr; 返回 Passo 首頁",
+        m1p_eyebrow: "<span class=\"pulse-dot\"></span> 1Password 遷移",
+        m1p_hero_title: "從 1Password 遷移至<br><span class=\"text-gradient\">本地優先的保管庫。</span>",
+        m1p_hero_text: "適用於 iPhone、iPad 與 Mac。裝置本地加密，無 Passo 保管庫伺服器，支援 <code>.1pux</code> 直接匯入。",
+        m1p_hero_dl: "下載 Passo",
+        m1p_hero_jump: "查看 3 步驟遷移",
+        m1p_arch_eyebrow: "安全架構",
+        m1p_arch_title: "不留可供攻擊的集中式伺服器。",
+        m1p_diag_aria: "對比雲端密碼管理器與 Passo 本地優先加密架構的示意圖",
+        m1p_diag_cloud_label: "傳統雲端",
+        m1p_diag_device: "你的裝置",
+        m1p_diag_cloud_client: "連線並登入廠商後端",
+        m1p_diag_vendor_dir: "使用者目錄與電子郵件",
+        m1p_diag_vendor_auth: "驗證 / SRP 與復原權杖",
+        m1p_diag_vendor_vault: "託管雲端保管庫",
+        m1p_diag_passo_label: "Passo",
+        m1p_diag_bypass: "無 Passo 伺服器",
+        m1p_diag_local: "裝置本地加密",
+        m1p_diag_local_sub: "主密碼 + Face ID / Touch ID",
+        m1p_diag_e2e: "端到端加密",
+        m1p_diag_backup: "本地 .passdata",
+        m1p_diag_backup_sub: "加密自動備份",
+        m1p_diag_icloud: "私有 iCloud",
+        m1p_diag_icloud_sub: "可選同步 (Pro)",
+        m1p_steps_eyebrow: "3 步驟遷移",
+        m1p_steps_title: "本地匯入 .1pux。",
+        m1p_step1_title: "匯出 .1pux",
+        m1p_step1_copy: "於 1Password 桌面版點擊 <strong>檔案 &rarr; 匯出 &rarr; 1PUX (<code>.1pux</code>)</strong>。匯出不會改動原保管庫；若用 iPhone/iPad 匯入，先以 AirDrop 傳送。",
+        m1p_step2_title: "在 Passo 匯入",
+        m1p_step2_copy: "開啟 <strong>設定 &rarr; 資料 &rarr; 匯入 &rarr; 1Password</strong>，選取 <code>.1pux</code> 檔案，完整保管庫皆可免費本地匯入。",
+        m1p_step3_title: "清理並啟用",
+        m1p_step3_copy: "刪除未加密的 <code>.1pux</code> 並清空垃圾桶，再於系統設定與 Safari/Chrome 開啟 <strong>Passo 自動填入</strong>。",
+        m1p_footnote: "支援登入、2FA (TOTP)、信用卡、備忘錄、證件、SSH 金鑰與標籤（Passkeys 與附件不隨 <code>.1pux</code> 轉入）。完整匯入免費，Passo Pro 解鎖無限新增項目與 iCloud 同步。",
+        m1p_cta_title: "準備好遷移了嗎？",
+        m1p_cta_dl: "下載 Mac / iOS 版"
+    },
+    ja: {
+        lang_label: "言語",
+        feat7_link: "1Password 移行ガイドを見る →",
+        footer_migrate_1p: "1Password から移行",
+        m1p_title: "1Password から Passo へ移行 | ローカルファーストのパスワードマネージャー",
+        m1p_description: "iPhone、iPad、Mac で 1Password から Passo へ移行。マスターパスワードと生体認証、ローカルバックアップ、任意のプライベート iCloud 同期、.1pux 直接インポートに対応。",
+        m1p_og_title: "1Password から Passo へ移行 | ローカルファーストのパスワードマネージャー",
+        m1p_og_description: "iPhone、iPad、Mac 対応。デバイス上で暗号化し、Passo 保管庫サーバーなしで .1pux を直接インポート。",
+        m1p_back: "&larr; Passo ホームへ",
+        m1p_eyebrow: "<span class=\"pulse-dot\"></span> 1Password 移行",
+        m1p_hero_title: "1Password から、<br><span class=\"text-gradient\">ローカルファーストの保管庫へ。</span>",
+        m1p_hero_text: "iPhone・iPad・Mac 対応。デバイス上で暗号化し、Passo の保管庫サーバーを持たず、<code>.1pux</code> から直接移行できます。",
+        m1p_hero_dl: "Passo をダウンロード",
+        m1p_hero_jump: "3ステップの手順を見る",
+        m1p_arch_eyebrow: "セキュリティアーキテクチャ",
+        m1p_arch_title: "標的となる中央サーバーを持たない設計。",
+        m1p_diag_aria: "クラウド型パスワードマネージャーと Passo のローカルファースト暗号化を比較する図",
+        m1p_diag_cloud_label: "クラウド型",
+        m1p_diag_device: "あなたの端末",
+        m1p_diag_cloud_client: "ベンダー基盤へサインイン",
+        m1p_diag_vendor_dir: "ユーザーディレクトリ・メール",
+        m1p_diag_vendor_auth: "認証 / SRP・復旧トークン",
+        m1p_diag_vendor_vault: "ホスト型クラウド保管庫",
+        m1p_diag_passo_label: "Passo",
+        m1p_diag_bypass: "Passo サーバーなし",
+        m1p_diag_local: "端末上で暗号化",
+        m1p_diag_local_sub: "マスターパスワード + Face ID / Touch ID",
+        m1p_diag_e2e: "E2E 暗号化",
+        m1p_diag_backup: "ローカル .passdata",
+        m1p_diag_backup_sub: "暗号化バックアップ",
+        m1p_diag_icloud: "プライベート iCloud",
+        m1p_diag_icloud_sub: "任意同期 (Pro)",
+        m1p_steps_eyebrow: "3ステップ移行",
+        m1p_steps_title: ".1pux をローカルでインポート。",
+        m1p_step1_title: ".1pux をエクスポート",
+        m1p_step1_copy: "デスクトップ版 1Password で <strong>ファイル &rarr; エクスポート &rarr; 1PUX (<code>.1pux</code>)</strong>。元データは変更されません（iPhone/iPad へは AirDrop で転送）。",
+        m1p_step2_title: "Passo にインポート",
+        m1p_step2_copy: "<strong>設定 &rarr; データ &rarr; インポート &rarr; 1Password</strong> から <code>.1pux</code> を選択。保管庫全体を無料でインポートできます。",
+        m1p_step3_title: "削除して自動入力を有効化",
+        m1p_step3_copy: "暗号化されていない <code>.1pux</code> を削除しゴミ箱を空にした後、システム設定や Safari / Chrome で <strong>Passo 自動入力</strong>を有効化。",
+        m1p_footnote: "ログイン、2FA (TOTP)、カード、メモ、身分証、SSH キー、タグに対応（パスキーと添付ファイルは <code>.1pux</code> で自動移行されません）。全件インポートは無料、Pro で無制限の新規作成と iCloud 同期を追加できます。",
+        m1p_cta_title: "移行を始めますか？",
+        m1p_cta_dl: "Mac / iOS 版をダウンロード"
+    },
+    es: {
+        lang_label: "Idioma",
+        feat7_link: "Guía de migración desde 1Password →",
+        footer_migrate_1p: "Cambiar desde 1Password",
+        m1p_title: "Migrar de 1Password a Passo | Gestor de contraseñas local",
+        m1p_description: "Pasa de 1Password a Passo en iPhone, iPad y Mac. Cifrado local con contraseña maestra y biometría, copias locales, iCloud privado opcional e importación .1pux.",
+        m1p_og_title: "Migrar de 1Password a Passo | Gestor de contraseñas local",
+        m1p_og_description: "Para iPhone, iPad y Mac: cifrado en tu dispositivo, sin servidores de bóveda de Passo e importación directa .1pux.",
+        m1p_back: "&larr; Volver a Passo",
+        m1p_eyebrow: "<span class=\"pulse-dot\"></span> Migración desde 1Password",
+        m1p_hero_title: "Pasa de 1Password a una <span class=\"text-gradient\">bóveda local primero.</span>",
+        m1p_hero_text: "Para iPhone, iPad y Mac. Cifrado en tu dispositivo, sin servidores de bóveda de Passo e importación directa desde <code>.1pux</code>.",
+        m1p_hero_dl: "Descargar Passo",
+        m1p_hero_jump: "Ver guía en 3 pasos",
+        m1p_arch_eyebrow: "Arquitectura de seguridad",
+        m1p_arch_title: "Sin servidor central que atacar.",
+        m1p_diag_aria: "Diagrama que compara gestores en la nube con el cifrado local de Passo",
+        m1p_diag_cloud_label: "Modelo nube",
+        m1p_diag_device: "Tu dispositivo",
+        m1p_diag_cloud_client: "Inicia sesión en el proveedor",
+        m1p_diag_vendor_dir: "Directorio y correos",
+        m1p_diag_vendor_auth: "Auth / SRP y recuperación",
+        m1p_diag_vendor_vault: "Bóveda en la nube",
+        m1p_diag_passo_label: "Passo",
+        m1p_diag_bypass: "Sin servidores de Passo",
+        m1p_diag_local: "Cifrado en el dispositivo",
+        m1p_diag_local_sub: "Contraseña maestra + Face ID / Touch ID",
+        m1p_diag_e2e: "Cifrado E2E",
+        m1p_diag_backup: ".passdata local",
+        m1p_diag_backup_sub: "Copias cifradas",
+        m1p_diag_icloud: "iCloud privado",
+        m1p_diag_icloud_sub: "Sincronización opcional (Pro)",
+        m1p_steps_eyebrow: "Migración en 3 pasos",
+        m1p_steps_title: "Importa localmente desde .1pux.",
+        m1p_step1_title: "Exporta .1pux",
+        m1p_step1_copy: "En 1Password de escritorio: <strong>Archivo &rarr; Exportar &rarr; 1PUX (<code>.1pux</code>)</strong>. Exportar no altera tus datos de 1Password; usa AirDrop si importas en iPhone o iPad.",
+        m1p_step2_title: "Importa en Passo",
+        m1p_step2_copy: "Abre <strong>Ajustes &rarr; Datos &rarr; Importar &rarr; 1Password</strong> y elige tu archivo <code>.1pux</code>. Toda tu bóveda se importa gratis.",
+        m1p_step3_title: "Limpia y activa",
+        m1p_step3_copy: "Borra el archivo <code>.1pux</code> sin cifrar, vacía la Papelera y activa el <strong>Autorrelleno de Passo</strong> en Ajustes y Safari o Chrome.",
+        m1p_footnote: "Importa inicios, 2FA (TOTP), tarjetas, notas, identidades, claves SSH y etiquetas (passkeys y adjuntos no se transfieren en <code>.1pux</code>). La importación completa es gratis; Passo Pro añade elementos nuevos ilimitados e iCloud.",
+        m1p_cta_title: "¿Listo para cambiar?",
+        m1p_cta_dl: "Descargar para Mac e iOS"
+    }
+};
+
+Object.keys(translations).forEach((lang) => {
+    if (extraTranslations[lang]) {
+        Object.assign(translations[lang], extraTranslations[lang]);
+    }
+});
+
+const hasTranslation = (lang) => Object.prototype.hasOwnProperty.call(translations, lang);
+
 window.updatePricingDisplay = function(lang) {
-    if (!translations[lang]) return;
+    if (!hasTranslation(lang)) return;
     const toggleAnnual = document.getElementById('toggle-annual');
     const premiumPriceAmount = document.getElementById('premium-price-amount');
     const premiumPricePeriod = document.getElementById('premium-price-period');
@@ -605,7 +826,7 @@ window.updatePricingDisplay = function(lang) {
 };
 
 window.setLanguage = function(lang, { updateUrl = false } = {}) {
-    if (!translations[lang]) return;
+    if (!hasTranslation(lang)) return;
     
     document.documentElement.lang = lang;
     localStorage.setItem('passo_lang', lang);
@@ -613,13 +834,20 @@ window.setLanguage = function(lang, { updateUrl = false } = {}) {
     document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
         if (translations[lang][key]) {
-            if (key === 'title') {
+            if (el.tagName === 'TITLE') {
                 document.title = translations[lang][key];
-            } else if (key === 'description') {
+            } else if (el.tagName === 'META') {
                 el.setAttribute('content', translations[lang][key]);
             } else {
                 el.innerHTML = translations[lang][key];
             }
+        }
+    });
+
+    document.querySelectorAll('[data-i18n-content]').forEach(el => {
+        const key = el.getAttribute('data-i18n-content');
+        if (translations[lang][key]) {
+            el.setAttribute('content', translations[lang][key]);
         }
     });
 
@@ -630,18 +858,21 @@ window.setLanguage = function(lang, { updateUrl = false } = {}) {
         }
     });
 
-    const socialMeta = {
-        'meta[property="og:title"]': 'og_title',
-        'meta[property="og:description"]': 'og_description',
-        'meta[name="twitter:title"]': 'og_title',
-        'meta[name="twitter:description"]': 'og_description'
-    };
-    Object.entries(socialMeta).forEach(([selector, key]) => {
-        const meta = document.querySelector(selector);
-        if (meta && translations[lang][key]) {
-            meta.setAttribute('content', translations[lang][key]);
-        }
-    });
+    const isDefaultHomePage = Boolean(document.querySelector('meta[property="og:title"]:not([data-i18n-content])'));
+    if (isDefaultHomePage) {
+        const socialMeta = {
+            'meta[property="og:title"]': 'og_title',
+            'meta[property="og:description"]': 'og_description',
+            'meta[name="twitter:title"]': 'og_title',
+            'meta[name="twitter:description"]': 'og_description'
+        };
+        Object.entries(socialMeta).forEach(([selector, key]) => {
+            const meta = document.querySelector(selector);
+            if (meta && translations[lang][key]) {
+                meta.setAttribute('content', translations[lang][key]);
+            }
+        });
+    }
 
     const localeMap = { en: 'en_US', zh: 'zh_CN', 'zh-Hant': 'zh_TW', ja: 'ja_JP', es: 'es_ES' };
     const ogLocale = document.querySelector('meta[property="og:locale"]');
@@ -670,9 +901,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const urlLang = urlParams.get('lang');
     
     let defaultLang = 'en';
-    if (urlLang && translations[urlLang]) {
+    if (urlLang && hasTranslation(urlLang)) {
         defaultLang = urlLang;
-    } else if (savedLang && translations[savedLang]) {
+    } else if (savedLang && hasTranslation(savedLang)) {
         defaultLang = savedLang;
     } else if (browserLang.startsWith('zh-tw') || browserLang.startsWith('zh-hk') || browserLang.startsWith('zh-hant')) {
         defaultLang = 'zh-Hant';

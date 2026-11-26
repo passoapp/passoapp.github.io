@@ -68,7 +68,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="./icon.svg">
-    <link rel="stylesheet" href="./styles.css?v=2.0">
+    <link rel="stylesheet" href="./styles.css?v=2.10">
     <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -98,7 +98,7 @@
             <div class="header-actions">
                 <div class="lang-switcher">
                     <svg class="lang-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
-                    <select id="lang-select" class="lang-select" onchange="if(window.setLanguage) window.setLanguage(this.value, { updateUrl: true })">
+                    <select id="lang-select" class="lang-select" aria-label="Language" data-i18n-aria="lang_label" onchange="if(window.setLanguage) window.setLanguage(this.value, { updateUrl: true })">
                         <option value="en">English</option>
                         <option value="zh">中文</option>
                         <option value="zh-Hant">繁體中文</option>
@@ -384,6 +384,7 @@
                         </div>
                         <h3 data-i18n="feat7_title">Easy to switch</h3>
                         <p data-i18n="feat7_desc">Import instantly from 1Password, Bitwarden, Apple Passwords, Elpass, or a previous Passo export.</p>
+                        <a class="text-link feature-link" href="./migrate-from-1password.html" data-i18n="feat7_link">1Password migration guide →</a>
                     </article>
                 </div>
             </div>
@@ -473,9 +474,7 @@
                             <li class="feature-item"><span class="feat-check feat-check-light">✓</span> <span data-i18n="feat_all_free">Everything in Free</span></li>
                             <li class="feature-item"><span class="feat-check feat-check-light">✓</span> <span data-i18n="feat_unlimited_items">Unlimited vault items</span></li>
                             <li class="feature-item"><span class="feat-check feat-check-light">✓</span> <span data-i18n="feat_sync">iCloud sync, end-to-end encrypted</span></li>
-                            <li class="feature-item"><span class="feat-check feat-check-light">✓</span> <span data-i18n="feat_history_pro">Item version history &amp; rollback</span></li>
                             <li class="feature-item"><span class="feat-check feat-check-light">✓</span> <span data-i18n="feat_multidevice">iPhone, iPad &amp; Mac, always in sync</span></li>
-                            <li class="feature-item"><span class="feat-check feat-check-light">✓</span> <span data-i18n="feat_priority">Priority support</span></li>
                         </ul>
                         <a class="button button-glow pricing-cta pricing-cta-premium" href="https://apps.apple.com/app/id6757607918" data-i18n="plan_premium_cta">Start 1-Month Free Trial</a>
                     </article>
@@ -496,9 +495,9 @@
                         <h2 data-i18n="cta_title">Clean, native password management for iPhone and Mac.</h2>
                     </div>
                     <div class="hero-actions stagger-fade-in" style="position: relative; z-index: 10; margin-top: 32px; transition-delay: 0.2s">
-                        <a class="button button-glow" href="#" data-store-link="ios" data-i18n="cta_dl_ios">Download for iPhone</a>
-                        <a class="button button-glass" href="#" data-store-link="mac" data-i18n="cta_dl_mac">Download for Mac</a>
-                        <a class="button button-glass" href="#" data-store-link="chrome" data-i18n="cta_dl_chrome">Add Chrome Extension</a>
+                        <a class="button button-glow" href="https://apps.apple.com/app/id6757607918" data-store-link="ios" data-i18n="cta_dl_ios">Download for iPhone</a>
+                        <a class="button button-glass" href="https://apps.apple.com/app/id6757607918" data-store-link="mac" data-i18n="cta_dl_mac">Download for Mac</a>
+                        <a class="button button-glass" href="https://chromewebstore.google.com/detail/passo/foganognoheefgiklkinadlkjkgbikge" data-store-link="chrome" data-i18n="cta_dl_chrome">Add Chrome Extension</a>
                     </div>
                     <div class="platform-row stagger-fade-in" style="margin-top: 32px; transition-delay: 0.3s">
                         <div class="platform-chip glass-badge" data-i18n="chip_ios">iOS &amp; iPadOS (Split View)</div>
@@ -521,6 +520,7 @@
                 <p>Passo</p>
             </div>
             <div class="footer-links">
+                <a href="./migrate-from-1password.html" data-i18n="footer_migrate_1p">Switch from 1Password</a>
                 <a href="./privacy-policy.html" data-i18n="footer_privacy">Privacy Policy</a>
                 <a href="./terms.html" data-i18n="footer_terms">Terms of Service</a>
                 <a href="mailto:passo@sent.as" data-i18n="footer_support">Support</a>
@@ -528,7 +528,7 @@
         </div>
     </footer>
 
-    <script src="./script.js?v=2.0"></script>
+    <script src="./script.js?v=2.10"></script>
     <script>
         // Simple observer for fade-in animations on scroll
         document.addEventListener("DOMContentLoaded", () => {
