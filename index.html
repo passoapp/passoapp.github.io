@@ -18,7 +18,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://getpasso.xyz">
     <meta property="og:title" content="Passo | Local First, Agent Friendly Password Manager">
-    <meta property="og:description" content="A local-first password manager for iPhone and Mac with encrypted vaults, private iCloud sync, passkeys, 2FA authenticator, developer environments, and a secure local CLI.">
+    <meta property="og:description" content="Passo is a local-first, agent-friendly password manager for iPhone and Mac with encrypted vaults, biometric unlock, private iCloud sync, passkeys, 2FA authenticator, developer environments, and a secure local CLI.">
     <meta property="og:site_name" content="Passo">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="zh_CN">
@@ -32,7 +32,7 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Passo | Local First, Agent Friendly Password Manager">
-    <meta name="twitter:description" content="A local-first password manager for iPhone and Mac with encrypted vaults, private iCloud sync, passkeys, 2FA authenticator, developer environments, and a secure local CLI.">
+    <meta name="twitter:description" content="Passo is a local-first, agent-friendly password manager for iPhone and Mac with encrypted vaults, biometric unlock, private iCloud sync, passkeys, 2FA authenticator, developer environments, and a secure local CLI.">
     <meta name="twitter:image" content="https://getpasso.xyz/og-image.png">
 
     <!-- JSON-LD Structured Data -->
@@ -46,7 +46,7 @@
                 "operatingSystem": "iOS, macOS",
                 "applicationCategory": "SecurityApplication",
                 "inLanguage": ["en", "zh-Hans", "zh-Hant", "ja", "es"],
-                "description": "Passo is a local-first, agent-friendly password manager for iPhone and Mac with encrypted vaults, private iCloud sync, passkeys, 2FA authenticator, developer environments, and a secure local CLI.",
+                "description": "Passo is a local-first, agent-friendly password manager for iPhone and Mac with encrypted vaults, biometric unlock, private iCloud sync, passkeys, 2FA authenticator, developer environments, and a secure local CLI.",
                 "url": "https://getpasso.xyz",
                 "author": {
                     "@type": "Organization",
@@ -63,22 +63,11 @@
     }
     </script>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="./icon.svg">
-    <link rel="stylesheet" href="./styles.css?v=2.10">
+    <link rel="stylesheet" href="./styles.css?v=3.0">
     <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-    <!-- Animated background aura -->
-    <div class="aura-container">
-        <div class="aura aura-1"></div>
-        <div class="aura aura-2"></div>
-        <div class="aura aura-3"></div>
-    </div>
-
     <header class="site-header">
         <div class="container header-inner">
             <a class="brand" href="#top" aria-label="Passo homepage">
@@ -88,16 +77,18 @@
                 <span>Passo</span>
             </a>
 
-            <nav class="site-nav" id="primary-nav" aria-label="Primary">
+            <nav class="site-nav" id="primary-nav" aria-label="Primary" data-i18n-aria="nav_aria">
                 <a href="#features" data-i18n="nav_features">Features</a>
+                <a href="#cli" data-i18n="nav_cli">CLI &amp; Agents</a>
+                <a href="#trust" data-i18n="nav_security">Security</a>
                 <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
-                <a href="#platforms" data-i18n="nav_platforms">Platforms</a>
                 <a href="./privacy-policy.html" data-i18n="nav_privacy">Privacy</a>
+                <a class="button button-primary nav-mobile-cta" href="#download" data-i18n="cta_get">Get Passo</a>
             </nav>
 
             <div class="header-actions">
                 <div class="lang-switcher">
-                    <svg class="lang-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                    <svg class="lang-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
                     <select id="lang-select" class="lang-select" aria-label="Language" data-i18n-aria="lang_label" onchange="if(window.setLanguage) window.setLanguage(this.value, { updateUrl: true })">
                         <option value="en">English</option>
                         <option value="zh">中文</option>
@@ -105,8 +96,9 @@
                         <option value="ja">日本語</option>
                         <option value="es">Español</option>
                     </select>
+                    <svg class="lang-chevron" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
                 </div>
-                <a class="button button-glass header-cta" href="#download" data-i18n="cta_get">Get Passo</a>
+                <a class="button button-primary header-cta" href="#download" data-i18n="cta_get">Get Passo</a>
                 <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" data-i18n-aria="menu_label">
                     <span></span><span></span><span></span>
                 </button>
@@ -115,310 +107,455 @@
     </header>
 
     <main id="top">
+        <!-- Hero -->
         <section class="hero">
-            <div class="container hero-grid">
-                <div class="hero-copy slide-up fade-in">
-                    <div class="eyebrow glass-pill" data-i18n="hero_eyebrow">
-                        <span class="pulse-dot"></span> Local First, Agent Friendly
-                    </div>
-                    <h1 data-i18n="hero_title">Local first. Agent friendly.<br> <span class="text-gradient">Beautifully secure.</span></h1>
+            <div class="container">
+                <div class="hero-header slide-up fade-in">
+                    <div class="hero-kicker" data-i18n="hero_eyebrow">Apple Native Password Manager · iPhone, iPad &amp; Mac</div>
+                    <h1 data-i18n="hero_title">Local first. Agent friendly.<br><span class="title-accent">Beautifully secure.</span></h1>
                     <p class="hero-text" data-i18n="hero_text">
-                        Passo keeps your vault encrypted on your device, with private iCloud sync when you choose it—and a secure local CLI for the automations and agents you trust.
+                        Passo keeps your passwords, passkeys, and developer environments encrypted on your device, with private iCloud sync when you choose it—and a secure local CLI for the automations and agents you trust.
                     </p>
 
                     <div class="hero-actions">
-                        <a class="button button-glow" href="https://apps.apple.com/app/id6757607918" data-store-link="ios" data-i18n="hero_dl_ios">
-                            Download for iOS
-                        </a>
-                        <a class="button button-glass" href="https://apps.apple.com/app/id6757607918" data-store-link="mac" data-i18n="hero_dl_mac">
+                        <a class="button button-primary button-lg" href="https://apps.apple.com/app/id6757607918" data-store-link="mac" data-i18n="hero_dl_mac">
                             Download for Mac
                         </a>
+                        <a class="button button-secondary button-lg" href="https://apps.apple.com/app/id6757607918" data-store-link="ios" data-i18n="hero_dl_ios">
+                            Download for iPhone
+                        </a>
+                        <a class="hero-inline-link" href="./migrate-from-1password.html" data-i18n="feat7_link">1Password migration guide →</a>
                     </div>
 
-                    <div class="hero-points">
-                        <div class="point-chip" data-i18n="point_local"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg> Local Vault</div>
-                        <div class="point-chip" data-i18n="point_bio"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg> Face ID / Touch ID</div>
-                        <div class="point-chip" data-i18n="point_sync"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19c2.485 0 4.5-2.015 4.5-4.5S19.985 10 17.5 10c-.394 0-.77.05-1.127.143A6.985 6.985 0 0 0 10 4a7 7 0 0 0-6.91 8A4.5 4.5 0 0 0 4.5 21H17z"></path></svg> iCloud sync</div>
-                        <div class="point-chip" data-i18n="point_env"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg> Developer .env</div>
+                    <div class="hero-spec-bar">
+                        <div class="spec-item" data-i18n="point_local"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg> Local Vault</div>
+                        <span class="spec-sep" aria-hidden="true"></span>
+                        <div class="spec-item" data-i18n="point_bio"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg> Face ID / Touch ID</div>
+                        <span class="spec-sep" aria-hidden="true"></span>
+                        <div class="spec-item" data-i18n="point_sync"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19c2.485 0 4.5-2.015 4.5-4.5S19.985 10 17.5 10c-.394 0-.77.05-1.127.143A6.985 6.985 0 0 0 10 4a7 7 0 0 0-6.91 8A4.5 4.5 0 0 0 4.5 21H17z"></path></svg> Private iCloud sync</div>
+                        <span class="spec-sep" aria-hidden="true"></span>
+                        <div class="spec-item" data-i18n="point_env"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg> Developer .env &amp; CLI</div>
                     </div>
                 </div>
 
-                <div class="hero-visual" aria-hidden="true">
-                    <div class="stagger-fade-in mock-mac-wrapper" style="transition-delay: 0.1s;">
-                        <div class="mock-mac glass-panel">
-                        <div class="mock-bar">
-                            <span class="dot close"></span>
-                            <span class="dot minimize"></span>
-                            <span class="dot maximize"></span>
+                <!-- Organic macOS + iPhone Real Screenshot Composition -->
+                <div class="hero-stage stagger-fade-in" style="transition-delay: 0.12s;">
+                    <div class="device-composition">
+                        <div class="comp-mac">
+                            <img
+                                id="showcase-img-mac"
+                                src="./assets/screenshots/mac-vault-en.webp"
+                                data-src-template="./assets/screenshots/mac-vault-{lang}.webp"
+                                data-i18n-alt="hero_mac_alt"
+                                alt="Passo native macOS app showing encrypted vault items, passkeys, and developer environments"
+                                width="1800"
+                                height="1107"
+                                decoding="async"
+                                fetchpriority="high"
+                            >
                         </div>
-                        <div class="mock-body">
-                            <div class="mock-sidebar">
-                                <div class="mock-sidebar-title">PASSO</div>
-                                <div class="mock-item active" data-i18n="mock_all">
-                                    <div class="mock-icon"></div> All Items
-                                </div>
-                                <div class="mock-item" data-i18n="mock_fav">
-                                    <div class="mock-icon star"></div> Favorites
-                                </div>
-                                <div class="mock-item" data-i18n="mock_passkeys">
-                                    <div class="mock-icon key"></div> Passkeys
-                                </div>
-                                <div class="mock-item" data-i18n="mock_cards">
-                                    <div class="mock-icon card"></div> Cards
-                                </div>
-                                <div class="mock-item" data-i18n="mock_identities">
-                                    <div class="mock-icon identity"></div> Identities
-                                </div>
-                                <div class="mock-item" data-i18n="mock_envs">
-                                    <div class="mock-icon env"></div> Environments
-                                </div>
-                                <div class="mock-item" data-i18n="mock_notes">
-                                    <div class="mock-icon note"></div> Notes
-                                </div>
-                            </div>
-                            <div class="mock-panel">
-                                <div class="mock-search glass-input" data-i18n="mock_search">
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
-                                    Search passwords &amp; secrets...
-                                </div>
-                                <div class="mock-list">
-                                    <div class="mock-row">
-                                        <div class="row-icon apple">A</div>
-                                        <div class="row-details">
-                                            <strong>Apple ID</strong>
-                                            <span>apple.com</span>
-                                        </div>
-                                        <div class="row-badge passkey" data-i18n="badge_passkey">Passkey</div>
-                                    </div>
-                                    <div class="mock-row">
-                                        <div class="row-icon github">G</div>
-                                        <div class="row-details">
-                                            <strong>GitHub</strong>
-                                            <span>alex · <span class="otp-digits">582 914</span></span>
-                                        </div>
-                                        <div class="row-badge otp" data-i18n="badge_totp">2FA Code</div>
-                                    </div>
-                                    <div class="mock-row">
-                                        <div class="row-icon env">E</div>
-                                        <div class="row-details">
-                                            <strong>.env.production</strong>
-                                            <span>12 variables · Encrypted</span>
-                                        </div>
-                                        <div class="row-badge env" data-i18n="badge_env">Environment</div>
-                                    </div>
-                                    <div class="mock-row">
-                                        <div class="row-icon identity">ID</div>
-                                        <div class="row-details">
-                                            <strong>Passport</strong>
-                                            <span>alex · Exp 2034</span>
-                                        </div>
-                                        <div class="row-badge identity" data-i18n="badge_identity">Identity</div>
-                                    </div>
-                                    <div class="mock-row">
-                                        <div class="row-icon bank">B</div>
-                                        <div class="row-details">
-                                            <strong>Chase Visa</strong>
-                                            <span>•••• 4242</span>
-                                        </div>
-                                        <div class="row-badge card-badge" data-i18n="badge_card">Card</div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    </div>
-
-                    <div class="stagger-fade-in mock-phone-wrapper" style="transition-delay: 0.3s;">
-                        <div class="mock-phone floating">
-                            <div class="mock-phone-screen">
-                                <div class="phone-status-bar">
-                                    <span class="phone-time">09:41</span>
-                                    <div class="phone-island"></div>
-                                    <div class="phone-status-icons">
-                                        <svg width="13" height="9" viewBox="0 0 14 10" fill="currentColor"><path d="M1 8h2v2H1V8zm3-2h2v4H4V6zm3-3h2v7H7V3zm3-3h2v10h-2V0z"/></svg>
-                                        <svg width="11" height="9" viewBox="0 0 12 10" fill="currentColor"><path d="M6 2C3.8 2 1.8 2.9.4 4.4L6 10l5.6-5.6C10.2 2.9 8.2 2 6 2zm0-2C2.7 0 0 1.3 0 1.3l1 1.2S3.3 1.5 6 1.5s5 1 5 1l1-1.2S9.3 0 6 0z"/></svg>
-                                        <svg width="16" height="9" viewBox="0 0 22 11" fill="currentColor"><rect x="0.5" y="0.5" width="18" height="10" rx="3" fill="none" stroke="currentColor"/><rect x="2" y="2" width="12" height="7" rx="1.5"/><path d="M20 3.5v4a1.5 1.5 0 0 0 1.5-1.5v-1A1.5 1.5 0 0 0 20 3.5z"/></svg>
-                                    </div>
-                                </div>
-                                <div class="phone-header">
-                                    <h2 class="phone-title" data-i18n="phone_fav">Favorites</h2>
-                                </div>
-                                <div class="phone-search glass-input" data-i18n="phone_search">
-                                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
-                                    Search...
-                                </div>
-                                <div class="phone-group">
-                                    <div class="phone-row">
-                                        <div class="row-icon github">G</div>
-                                        <div class="row-details">
-                                            <strong>GitHub</strong>
-                                            <span>alex · <span class="otp-digits">582 914</span></span>
-                                        </div>
-                                        <div class="row-badge otp">2FA</div>
-                                    </div>
-                                    <div class="phone-row">
-                                        <div class="row-icon apple">A</div>
-                                        <div class="row-details">
-                                            <strong>Apple ID</strong>
-                                            <span>apple.com</span>
-                                        </div>
-                                        <div class="row-badge passkey" data-i18n="badge_passkey">Passkey</div>
-                                    </div>
-                                    <div class="phone-row">
-                                        <div class="row-icon env">E</div>
-                                        <div class="row-details">
-                                            <strong>.env.production</strong>
-                                            <span>12 variables</span>
-                                        </div>
-                                        <div class="row-badge env">Env</div>
-                                    </div>
-                                    <div class="phone-row">
-                                        <div class="row-icon identity">ID</div>
-                                        <div class="row-details">
-                                            <strong>Passport</strong>
-                                            <span>Alex · Exp 2034</span>
-                                        </div>
-                                        <div class="row-badge identity" data-i18n="badge_identity">Identity</div>
-                                    </div>
-                                    <div class="phone-row">
-                                        <div class="row-icon bank">B</div>
-                                        <div class="row-details">
-                                            <strong>Chase Visa</strong>
-                                            <span>•••• 4242</span>
-                                        </div>
-                                        <div class="row-badge card-badge" data-i18n="badge_card">Card</div>
-                                    </div>
-                                </div>
-                                <div class="phone-tabbar-pill">
-                                    <div class="phone-tab">
-                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-                                        <span data-i18n="tab_passwords">Vault</span>
-                                    </div>
-                                    <div class="phone-tab active">
-                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-                                        <span data-i18n="tab_fav">Favorites</span>
-                                    </div>
-                                    <div class="phone-tab">
-                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
-                                        <span data-i18n="tab_settings">Settings</span>
-                                    </div>
-                                </div>
-                                <div class="phone-home-indicator"></div>
-                            </div>
-                            <div class="phone-glow"></div>
+                        <div class="comp-phone">
+                            <img
+                                id="showcase-img-ios"
+                                src="./assets/screenshots/ios-phone-en.webp"
+                                data-src-template="./assets/screenshots/ios-phone-{lang}.webp"
+                                data-i18n-alt="hero_ios_alt"
+                                alt="Passo native iOS app on iPhone showing favorites vault and quick access"
+                                width="548"
+                                height="1180"
+                                decoding="async"
+                            >
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Section 01: Asymmetric Bento Capabilities -->
         <section class="section features-section" id="features">
             <div class="container">
                 <div class="section-heading">
-                    <div class="eyebrow glass-pill stagger-fade-in" data-i18n="feat_eyebrow" style="transition-delay: 0.1s">Core features</div>
-                    <h2 class="stagger-fade-in" data-i18n="feat_title" style="transition-delay: 0.2s">Everything important,<br>without the noise.</h2>
+                    <div class="section-kicker stagger-fade-in" data-i18n="feat_eyebrow">01 / Core capabilities</div>
+                    <h2 class="stagger-fade-in" data-i18n="feat_title" style="transition-delay: 0.08s">Everything important,<br>without the noise.</h2>
                 </div>
 
-                <div class="feature-grid">
-                    <article class="feature-card glass-panel interactive-card stagger-fade-in" style="transition-delay: 0.05s">
-                        <div class="feature-icon secure-bg">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C9.23858 2 7 4.23858 7 7V10H6C4.89543 10 4 10.8954 4 12V20C4 21.1046 4.89543 22 6 22H18C19.1046 22 20 21.1046 20 20V12C20 10.8954 19.1046 10 18 10H17V7C17 4.23858 14.7614 2 12 2ZM9 7C9 5.34315 10.3431 4 12 4C13.6569 4 15 5.34315 15 7V10H9V7ZM12 14.5C12.8284 14.5 13.5 15.1716 13.5 16C13.5 16.4862 13.2678 16.9181 12.9102 17.1895L13.25 19H10.75L11.0898 17.1895C10.7322 16.9181 10.5 16.4862 10.5 16C10.5 15.1716 11.1716 14.5 12 14.5Z"/></svg>
+                <div class="bento-grid">
+                    <!-- Bento 1 (Wide 7-col): Browser Autofill & Built-in 2FA -->
+                    <article class="bento-card bento-span-7 stagger-fade-in">
+                        <div class="bento-copy">
+                            <div class="bento-icon-row">
+                                <div class="feature-icon" aria-hidden="true">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                                </div>
+                                <span class="bento-tag">Safari · Chrome · TOTP</span>
+                            </div>
+                            <h3 data-i18n="feat5_title">Browser-ready with built-in 2FA</h3>
+                            <p data-i18n="feat5_desc">Lightning-fast autofill for Safari and Chrome with native password generator, built-in TOTP 2FA codes, and smart save popovers.</p>
                         </div>
-                        <h3 data-i18n="feat1_title">Secure by default</h3>
-                        <p data-i18n="feat1_desc">Encrypted local vaults and seamless biometric unlock with Face ID and Touch ID right out of the box.</p>
+                        <div class="bento-visual autofill-demo" aria-hidden="true">
+                            <div class="autofill-bar">
+                                <span class="autofill-lock">
+                                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                                </span>
+                                <span>github.com/login</span>
+                            </div>
+                            <div class="autofill-popover">
+                                <div class="autofill-popover-row">
+                                    <span class="row-icon github sm">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                                    </span>
+                                    <div class="autofill-popover-meta">
+                                        <strong>GitHub</strong>
+                                        <span>alex@getpasso.xyz</span>
+                                    </div>
+                                    <span class="autofill-otp-pill">582 914</span>
+                                </div>
+                                <div class="autofill-popover-foot">
+                                    <span data-i18n="bento_demo_autofill">AutoFill Passkey &amp; 2FA</span>
+                                    <span class="kbd-hint">↵</span>
+                                </div>
+                            </div>
+                        </div>
                     </article>
-                    <article class="feature-card glass-panel interactive-card stagger-fade-in" style="transition-delay: 0.12s">
-                        <div class="feature-icon sync-bg">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M19.35 10.04C18.67 6.59 15.64 4 12 4C9.11 4 6.6 5.64 5.35 8.04C2.34 8.36 0 10.91 0 14C0 17.31 2.69 20 6 20H19C21.76 20 24 17.76 24 15C24 12.36 21.95 10.22 19.35 10.04ZM13 11V16H11V11H8L12 6.5L16 11H13Z"/></svg>
+
+                    <!-- Bento 2 (5-col): Secure by default -->
+                    <article class="bento-card bento-span-5 stagger-fade-in" style="transition-delay: 0.06s">
+                        <div class="bento-copy">
+                            <div class="bento-icon-row">
+                                <div class="feature-icon" aria-hidden="true">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                                </div>
+                            </div>
+                            <h3 data-i18n="feat1_title">Secure by default</h3>
+                            <p data-i18n="feat1_desc">Unlock in an instant with Face ID and Touch ID—your local vault stays encrypted out of the box.</p>
                         </div>
-                        <h3 data-i18n="feat2_title">Moves with you</h3>
-                        <p data-i18n="feat2_desc">End-to-end encrypted iCloud sync keeps your credentials updated across all Apple devices.</p>
+                        <div class="bento-visual biometric-demo" aria-hidden="true">
+                            <div class="biometric-pill">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg>
+                                <div>
+                                    <strong>Face ID &amp; Touch ID</strong>
+                                    <span data-i18n="bento_demo_encrypted">Encrypted on-device</span>
+                                </div>
+                            </div>
+                        </div>
                     </article>
-                    <article class="feature-card glass-panel interactive-card stagger-fade-in" style="transition-delay: 0.19s">
-                        <div class="feature-icon env-bg">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M3 4C1.89543 4 1 4.89543 1 6V18C1 19.1046 1.89543 20 3 20H21C22.1046 20 23 19.1046 23 18V6C23 4.89543 22.1046 4 21 4H3ZM5.70711 7.29289C5.31658 6.90237 4.68342 6.90237 4.29289 7.29289C3.90237 7.68342 3.90237 8.31658 4.29289 8.70711L7.58579 12L4.29289 15.2929C3.90237 15.6834 3.90237 16.3166 4.29289 16.7071C4.68342 17.0976 5.31658 17.0976 5.70711 16.7071L9.70711 12.7071C10.0976 12.3166 10.0976 11.6834 9.70711 11.2929L5.70711 7.29289ZM11 16C11 15.4477 11.4477 15 12 15H18C18.5523 15 19 15.4477 19 16C19 16.5523 18.5523 17 18 17H12C11.4477 17 11 16.5523 11 16Z"/></svg>
+
+                    <!-- Bento 3 (5-col): Private iCloud Sync -->
+                    <article class="bento-card bento-span-5 stagger-fade-in" style="transition-delay: 0.1s">
+                        <div class="bento-copy">
+                            <div class="bento-icon-row">
+                                <div class="feature-icon" aria-hidden="true">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                                </div>
+                            </div>
+                            <h3 data-i18n="feat2_title">Moves with you</h3>
+                            <p data-i18n="feat2_desc">Optional end-to-end encrypted iCloud sync keeps your credentials updated across iPhone, iPad, and Mac.</p>
                         </div>
-                        <h3 data-i18n="feat3_title">Developer Environments</h3>
-                        <p data-i18n="feat3_desc">Securely store API keys and .env variables in your vault, and use them in local projects without leaving plaintext secrets on disk.</p>
+                        <div class="bento-visual sync-demo" aria-hidden="true">
+                            <div class="sync-nodes">
+                                <span class="sync-node">Mac</span>
+                                <span class="sync-line"></span>
+                                <span class="sync-cloud-pill" data-i18n="bento_demo_icloud">Private iCloud</span>
+                                <span class="sync-line"></span>
+                                <span class="sync-node">iPhone · iPad</span>
+                            </div>
+                        </div>
                     </article>
-                    <article class="feature-card glass-panel interactive-card stagger-fade-in" style="transition-delay: 0.26s">
-                        <div class="feature-icon otp-bg">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C12.5523 2 13 2.44772 13 3V4.02901C17.4851 4.49886 21 8.33793 21 13C21 17.9706 16.9706 22 12 22C7.02944 22 3 17.9706 3 13C3 8.33793 6.51493 4.49886 11 4.02901V3C11 2.44772 11.4477 2 12 2ZM5.5 13C5.5 16.5899 8.41015 19.5 12 19.5C15.5899 19.5 18.5 16.5899 18.5 13C18.5 9.41015 15.5899 6.5 12 6.5C8.41015 6.5 5.5 9.41015 5.5 13ZM12 8C12.5523 8 13 8.44772 13 9V12.4142L14.7071 14.1213C15.0976 14.5118 15.0976 15.145 14.7071 15.5355C14.3166 15.9261 13.6834 15.9261 13.2929 15.5355L11.2929 13.5355C11.1054 13.348 11 13.0936 11 12.8284V9C11 8.44772 11.4477 8 12 8Z"/></svg>
+
+                    <!-- Bento 4 (Wide 7-col): Version History & Rollback -->
+                    <article class="bento-card bento-span-7 stagger-fade-in" style="transition-delay: 0.14s">
+                        <div class="bento-copy">
+                            <div class="bento-icon-row">
+                                <div class="feature-icon" aria-hidden="true">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
+                                </div>
+                                <span class="bento-tag" data-i18n="bento_tag_snapshots">Up to 100 snapshots</span>
+                            </div>
+                            <h3 data-i18n="feat8_title">Version History &amp; Rollback</h3>
+                            <p data-i18n="feat8_desc">Track up to 100 historical snapshots per item with visual field diffs and one-click restoration.</p>
                         </div>
-                        <h3 data-i18n="feat4_title">Built-in 2FA Authenticator</h3>
-                        <p data-i18n="feat4_desc">Generate time-based one-time codes (TOTP) from QR codes with automatic autofill in Safari and Chrome.</p>
+                        <div class="bento-visual diff-demo" aria-hidden="true">
+                            <div class="diff-head">
+                                <span class="diff-ver" data-i18n="bento_demo_ver">v14 · Rotated 2m ago</span>
+                                <span class="diff-restore-pill" data-i18n="bento_demo_restore">Restore v13</span>
+                            </div>
+                            <div class="diff-line diff-del"><span>-</span> <code>STRIPE_KEY=sk_live_•••81a0</code></div>
+                            <div class="diff-line diff-add"><span>+</span> <code>STRIPE_KEY=sk_live_•••4c10</code></div>
+                        </div>
                     </article>
-                    <article class="feature-card glass-panel interactive-card stagger-fade-in" style="transition-delay: 0.33s">
-                        <div class="feature-icon web-bg">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2ZM4.2 12C4.2 7.69218 7.69218 4.2 12 4.2C16.3078 4.2 19.8 7.69218 19.8 12C19.8 16.3078 16.3078 19.8 12 19.8C7.69218 19.8 4.2 16.3078 4.2 12Z"/>
-                                <polygon points="12,12 17,7 13.8,13.8" fill="#FFFFFF"/>
-                                <polygon points="12,12 7,17 10.2,10.2" fill="#FFFFFF" opacity="0.65"/>
-                                <circle cx="12" cy="12" r="1.5" fill="#FFFFFF"/>
-                            </svg>
+
+                    <!-- Bento 5 (Full-width): Easy Migration Strip -->
+                    <article class="bento-card bento-span-12 bento-migrate stagger-fade-in" style="transition-delay: 0.18s">
+                        <div class="bento-migrate-left">
+                            <div class="feature-icon" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            </div>
+                            <div>
+                                <h3 data-i18n="feat7_title">Easy to switch</h3>
+                                <p data-i18n="feat7_desc">Import instantly from 1Password, Bitwarden, Apple Passwords, Elpass, or a previous Passo export.</p>
+                            </div>
                         </div>
-                        <h3 data-i18n="feat5_title">Browser-ready</h3>
-                        <p data-i18n="feat5_desc">Lightning-fast autofill for Safari and Chrome with native password generator and smart save popovers.</p>
-                    </article>
-                    <article class="feature-card glass-panel interactive-card stagger-fade-in" style="transition-delay: 0.40s">
-                        <div class="feature-icon cli-bg">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M4.29289 5.29289C4.68342 4.90237 5.31658 4.90237 5.70711 5.29289L11.7071 11.2929C12.0976 11.6834 12.0976 12.3166 11.7071 12.7071L5.70711 18.7071C5.31658 19.0976 4.68342 19.0976 4.29289 19.0976C3.90237 18.7071 3.90237 18.0739 4.29289 17.6834L9.58579 12L4.29289 6.70711C3.90237 6.31658 3.90237 5.68342 4.29289 5.29289ZM13 16C13 15.4477 13.4477 15 14 15H19C19.5523 15 20 15.4477 20 16C20 16.5523 19.5523 17 19 17H14C13.4477 17 13 16.5523 13 16Z"/></svg>
+                        <div class="bento-migrate-right">
+                            <div class="source-pills" aria-hidden="true">
+                                <span>1Password .1pux</span>
+                                <span>Bitwarden</span>
+                                <span>Apple Passwords</span>
+                                <span>Elpass</span>
+                            </div>
+                            <a class="text-link" href="./migrate-from-1password.html" data-i18n="feat7_link">1Password migration guide →</a>
                         </div>
-                        <h3 data-i18n="feat6_title">Developer CLI</h3>
-                        <p data-i18n="feat6_desc">Manage your vault and inject secrets directly from the terminal with a fast, secure macOS CLI tool.</p>
-                    </article>
-                    <article class="feature-card glass-panel interactive-card stagger-fade-in" style="transition-delay: 0.47s">
-                        <div class="feature-icon history-bg">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
-                                <path d="M3 3v5h5"/>
-                                <path d="M12 7v5l4 2"/>
-                            </svg>
-                        </div>
-                        <h3 data-i18n="feat8_title">Version History &amp; Rollback</h3>
-                        <p data-i18n="feat8_desc">Track up to 100 historical snapshots per item with visual field diffs and one-click restoration.</p>
-                    </article>
-                    <article class="feature-card glass-panel interactive-card stagger-fade-in" style="transition-delay: 0.54s">
-                        <div class="feature-icon import-bg">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C12.5523 2 13 2.44772 13 3V11.5858L15.2929 9.29289C15.6834 8.90237 16.3166 8.90237 16.7071 9.29289C17.0976 9.68342 17.0976 10.3166 16.7071 10.7071L12.7071 14.7071C12.3166 15.0976 11.6834 15.0976 11.2929 14.7071L7.29289 10.7071C6.90237 10.3166 6.90237 9.68342 7.29289 9.29289C7.68342 8.90237 8.31658 8.90237 8.70711 9.29289L11 11.5858V3C11 2.44772 11.4477 2 12 2ZM5 16C5.55228 16 6 16.4477 6 17V18C6 18.5523 6.44772 19 7 19H17C17.5523 19 18 18.5523 18 18V17C18 16.4477 18.4477 16 19 16C19.5523 16 20 16.4477 20 17V18C20 19.6569 18.6569 21 17 21H7C5.34315 21 4 19.6569 4 18V17C4 16.4477 4.44772 16 5 16Z"/></svg>
-                        </div>
-                        <h3 data-i18n="feat7_title">Easy to switch</h3>
-                        <p data-i18n="feat7_desc">Import instantly from 1Password, Bitwarden, Apple Passwords, Elpass, or a previous Passo export.</p>
-                        <a class="text-link feature-link" href="./migrate-from-1password.html" data-i18n="feat7_link">1Password migration guide →</a>
                     </article>
                 </div>
             </div>
         </section>
 
+        <!-- Section 02: Rounded Obsidian Panel — Developer Environments & pso CLI -->
+        <section class="section cli-section" id="cli">
+            <div class="container">
+                <div class="cli-panel">
+                <div class="cli-layout">
+                    <div class="cli-copy stagger-fade-in">
+                        <div class="section-kicker section-kicker-dark" data-i18n="cli_eyebrow">02 / Developer &amp; Agent Workflows</div>
+                        <h2 data-i18n="cli_title">Keep .env off disk.<br>Keep agents authorized.</h2>
+                        <p class="cli-lead" data-i18n="cli_desc">
+                            Store API keys and developer environments in your encrypted local vault, then inject them into commands or authorize AI agents via our fast macOS <code>pso</code> CLI—without leaving plaintext secrets on disk.
+                        </p>
+
+                        <div class="cli-tabs" role="tablist" aria-label="CLI workflow examples" data-i18n-aria="cli_tabs_aria">
+                            <button type="button" class="cli-tab active" id="cli-tab-run" role="tab" aria-selected="true" aria-controls="cli-panel-run" tabindex="0" data-cli-tab="run">
+                                <span class="cli-tab-index">01</span>
+                                <div>
+                                    <strong data-i18n="cli_tab1_title">Inject .env at runtime</strong>
+                                    <span data-i18n="cli_tab1_sub">Zero plaintext .env files on disk</span>
+                                </div>
+                            </button>
+                            <button type="button" class="cli-tab" id="cli-tab-agent" role="tab" aria-selected="false" aria-controls="cli-panel-agent" tabindex="-1" data-cli-tab="agent">
+                                <span class="cli-tab-index">02</span>
+                                <div>
+                                    <strong data-i18n="cli_tab2_title">User-authorized AI agents</strong>
+                                    <span data-i18n="cli_tab2_sub">Explicit biometric approval per workflow</span>
+                                </div>
+                            </button>
+                            <button type="button" class="cli-tab" id="cli-tab-template" role="tab" aria-selected="false" aria-controls="cli-panel-template" tabindex="-1" data-cli-tab="template">
+                                <span class="cli-tab-index">03</span>
+                                <div>
+                                    <strong data-i18n="cli_tab3_title">Render config templates</strong>
+                                    <span data-i18n="cli_tab3_sub">Resolve vault references locally</span>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="cli-stage stagger-fade-in" style="transition-delay: 0.1s">
+                        <div class="terminal-window">
+                            <div class="terminal-bar">
+                                <div class="window-dots" aria-hidden="true">
+                                    <span class="dot close"></span>
+                                    <span class="dot minimize"></span>
+                                    <span class="dot maximize"></span>
+                                </div>
+                                <span class="terminal-title">zsh — pso</span>
+                                <span class="terminal-badge">macOS CLI</span>
+                            </div>
+
+                            <div class="terminal-body">
+                                <!-- Tab 1: Inject .env -->
+                                <div class="terminal-panel active" id="cli-panel-run" role="tabpanel" aria-labelledby="cli-tab-run" data-cli-panel="run">
+                                    <div class="term-line"><span class="term-prompt">$</span> <span class="term-cmd">pso run</span> <span class="term-flag">--env</span> <span class="term-arg">.env.production</span> <span class="term-muted">--</span> <span class="term-cmd">npm run dev</span></div>
+                                    <div class="term-auth-banner">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                        <span>Touch ID verified · Vault unlocked locally</span>
+                                    </div>
+                                    <div class="term-out"><span class="term-ok">✓</span> Loaded <span class="term-hi">12 secrets</span> from <code>.env.production</code> into process memory</div>
+                                    <div class="term-out"><span class="term-ok">✓</span> <span class="term-muted">0 plaintext files written to disk</span></div>
+                                    <div class="term-out term-spacer"><span class="term-dim">▸</span> ready - started server on http://localhost:3000</div>
+                                </div>
+
+                                <!-- Tab 2: Agent Auth -->
+                                <div class="terminal-panel" id="cli-panel-agent" role="tabpanel" aria-labelledby="cli-tab-agent" data-cli-panel="agent" hidden>
+                                    <div class="term-line"><span class="term-prompt">$</span> <span class="term-cmd">pso run</span> <span class="term-flag">--env</span> <span class="term-arg">staging-api</span> <span class="term-muted">--</span> <span class="term-cmd">./scripts/verify-deploy.sh</span></div>
+                                    <div class="term-auth-banner">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg>
+                                        <span>User authorization granted · Scoped to staging-api</span>
+                                    </div>
+                                    <div class="term-out"><span class="term-ok">✓</span> Injected <code>API_TOKEN</code>, <code>DEPLOY_HOOK</code> (redacted from stdout)</div>
+                                    <div class="term-out"><span class="term-ok">✓</span> Agent workflow completed without reading vault master key</div>
+                                    <div class="term-out term-spacer"><span class="term-dim">▸</span> Deploy health check passed (200 OK)</div>
+                                </div>
+
+                                <!-- Tab 3: Templates -->
+                                <div class="terminal-panel" id="cli-panel-template" role="tabpanel" aria-labelledby="cli-tab-template" data-cli-panel="template" hidden>
+                                    <div class="term-line"><span class="term-prompt">$</span> <span class="term-cmd">pso inject</span> <span class="term-flag">-i</span> <span class="term-arg">config.tpl.json</span> <span class="term-flag">-o</span> <span class="term-arg">config.local.json</span></div>
+                                    <div class="term-auth-banner">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                                        <span>Resolved 4 local vault references</span>
+                                    </div>
+                                    <div class="term-out"><span class="term-ok">✓</span> <code>passo://prod/stripe/key</code> → <span class="term-muted">injected</span></div>
+                                    <div class="term-out"><span class="term-ok">✓</span> <code>passo://prod/db/url</code> → <span class="term-muted">injected</span></div>
+                                    <div class="term-out term-spacer"><span class="term-dim">▸</span> Wrote config.local.json (chmod 600)</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="cli-meta-strip">
+                            <span data-i18n="cli_meta_env">Developer Environments</span>
+                            <span class="meta-dot" aria-hidden="true">·</span>
+                            <span data-i18n="cli_meta_cli">pso CLI &amp; Agent Skills</span>
+                            <span class="meta-dot" aria-hidden="true">·</span>
+                            <span data-i18n="cli_included_free">Included in Free</span>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 03: Trust & Zero-Server Architecture -->
         <section class="section trust-section" id="trust">
-            <div class="container trust-layout">
-                <div class="section-heading">
-                    <div class="eyebrow glass-pill" data-i18n="trust_eyebrow">Built for trust</div>
-                    <h2 data-i18n="trust_title">Your secrets stay yours.</h2>
-                    <p class="hero-text" data-i18n="trust_text">Passo is designed to minimize who can see your password manager data—whether you keep it on one device or choose to sync.</p>
-                    <a class="text-link" href="./privacy-policy.html" data-i18n="trust_link">Read our privacy approach</a>
+            <div class="container">
+                <div class="trust-header-grid">
+                    <div class="section-heading">
+                        <div class="section-kicker" data-i18n="trust_eyebrow">03 / Built for trust</div>
+                        <h2 data-i18n="trust_title">Your secrets stay yours.</h2>
+                        <p class="hero-text" data-i18n="trust_text">Passo is designed to minimize who can see your password manager data—whether you keep it on one device or choose to sync.</p>
+                        <a class="text-link" href="./privacy-policy.html" data-i18n="trust_link">Read our privacy approach →</a>
+                    </div>
+
+                    <div class="trust-pillars">
+                        <article class="trust-pillar">
+                            <span class="pillar-num">01</span>
+                            <div>
+                                <strong data-i18n="trust1_title">Encrypted on-device</strong>
+                                <p data-i18n="trust1_desc">Your passwords, passkeys, notes, and .env secrets are encrypted locally before they are stored.</p>
+                            </div>
+                        </article>
+                        <article class="trust-pillar">
+                            <span class="pillar-num">02</span>
+                            <div>
+                                <strong data-i18n="trust2_title">Private iCloud sync</strong>
+                                <p data-i18n="trust2_desc">When enabled, encrypted data syncs through your private iCloud account with end-to-end encryption.</p>
+                            </div>
+                        </article>
+                        <article class="trust-pillar">
+                            <span class="pillar-num">03</span>
+                            <div>
+                                <strong data-i18n="trust3_title">Local automation &amp; agents</strong>
+                                <p data-i18n="trust3_desc">Passo's secure local CLI lets trusted developer tools and AI agents access secrets safely when you authorize them, without saving plaintext files.</p>
+                            </div>
+                        </article>
+                    </div>
                 </div>
-                <div class="trust-grid">
-                    <article class="trust-card glass-panel">
-                        <strong data-i18n="trust1_title">Encrypted on-device</strong>
-                        <p data-i18n="trust1_desc">Your passwords, passkeys, notes, and .env secrets are encrypted locally before they are stored.</p>
-                    </article>
-                    <article class="trust-card glass-panel">
-                        <strong data-i18n="trust2_title">Private iCloud sync</strong>
-                        <p data-i18n="trust2_desc">When enabled, encrypted data syncs through your private iCloud account with end-to-end encryption.</p>
-                    </article>
-                    <article class="trust-card glass-panel">
-                        <strong data-i18n="trust3_title">Local automation &amp; agents</strong>
-                        <p data-i18n="trust3_desc">Passo's secure local CLI lets trusted developer tools and AI agents access secrets safely when you authorize them, without saving plaintext files.</p>
-                    </article>
+
+                <!-- Zero-Server Architecture Comparison right on Homepage -->
+                <div class="arch-schematic stagger-fade-in" role="region" aria-label="Architecture diagram comparing cloud password managers with Passo local-first encryption" data-i18n-aria="m1p_diag_aria">
+                    <div class="schematic-col schematic-col-cloud">
+                        <div class="schematic-head">
+                            <span class="schematic-pill schematic-pill-muted" data-i18n="m1p_diag_cloud_label">Cloud model</span>
+                        </div>
+
+                        <div class="schematic-node schematic-node-device">
+                            <div class="schematic-icon">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                            </div>
+                            <div class="schematic-node-text">
+                                <strong data-i18n="m1p_diag_device">Your Device</strong>
+                                <span data-i18n="m1p_diag_cloud_client">Signs in to vendor backend</span>
+                            </div>
+                        </div>
+
+                        <div class="schematic-connector schematic-connector-single" aria-hidden="true">
+                            <svg viewBox="0 0 24 34" width="24" height="34" fill="none">
+                                <line x1="12" y1="0" x2="12" y2="28" stroke="currentColor" stroke-width="1.75" stroke-dasharray="3 3"/>
+                                <path d="M7.5 24.5L12 29.5L16.5 24.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+
+                        <div class="schematic-stack schematic-stack-vendor">
+                            <div class="schematic-stack-item">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                                <span data-i18n="m1p_diag_vendor_dir">User directory &amp; emails</span>
+                            </div>
+                            <div class="schematic-stack-item">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+                                <span data-i18n="m1p_diag_vendor_auth">Auth / SRP &amp; recovery tokens</span>
+                            </div>
+                            <div class="schematic-stack-item">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                                <span data-i18n="m1p_diag_vendor_vault">Hosted cloud vault</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="schematic-col schematic-col-passo">
+                        <div class="schematic-head">
+                            <span class="schematic-pill schematic-pill-passo" data-i18n="m1p_diag_passo_label">Passo</span>
+                            <span class="schematic-zero-badge">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span data-i18n="m1p_diag_bypass">No Passo Servers</span>
+                            </span>
+                        </div>
+
+                        <div class="schematic-node schematic-node-passo">
+                            <div class="schematic-icon schematic-icon-passo">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                            </div>
+                            <div class="schematic-node-text">
+                                <strong data-i18n="m1p_diag_local">Encrypted on Device</strong>
+                                <span data-i18n="m1p_diag_local_sub">Master Password + Face ID / Touch ID</span>
+                            </div>
+                        </div>
+
+                        <div class="schematic-connector schematic-connector-fork" aria-hidden="true">
+                            <svg class="fork-lines-desktop" viewBox="0 0 400 62" fill="none" preserveAspectRatio="none">
+                                <path d="M200 0V34C200 38 197 40 193 40H105C101 40 98 42 98 46V57" stroke="currentColor" stroke-opacity="0.28" stroke-width="2" vector-effect="non-scaling-stroke"/>
+                                <path d="M200 34C200 38 203 40 207 40H295C299 40 302 42 302 46V57" stroke="currentColor" stroke-opacity="0.28" stroke-width="2" vector-effect="non-scaling-stroke"/>
+                                <path class="fork-flow-pulse" d="M200 0V34C200 38 197 40 193 40H105C101 40 98 42 98 46V57" stroke="currentColor" stroke-width="2" stroke-dasharray="6 10" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                                <path class="fork-flow-pulse" d="M200 34C200 38 203 40 207 40H295C299 40 302 42 302 46V57" stroke="currentColor" stroke-width="2" stroke-dasharray="6 10" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                            </svg>
+                            <svg class="fork-arrow-left" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                                <path d="M1.5 1.5L6 6.5L10.5 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <svg class="fork-arrow-right" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                                <path d="M1.5 1.5L6 6.5L10.5 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <svg class="fork-line-mobile" viewBox="0 0 24 44" width="24" height="44" fill="none">
+                                <line x1="12" y1="0" x2="12" y2="38" stroke="currentColor" stroke-opacity="0.28" stroke-width="2"/>
+                                <line class="fork-flow-pulse" x1="12" y1="0" x2="12" y2="38" stroke="currentColor" stroke-width="2" stroke-dasharray="6 10" stroke-linecap="round"/>
+                                <path d="M7.5 34.5L12 39.5L16.5 34.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span class="schematic-e2e-chip" data-i18n="m1p_diag_e2e">E2E Encrypted</span>
+                        </div>
+
+                        <div class="schematic-branches">
+                            <div class="schematic-branch-card">
+                                <div class="schematic-branch-icon schematic-branch-icon-backup">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                                </div>
+                                <div>
+                                    <strong data-i18n="m1p_diag_backup">Local .passdata</strong>
+                                    <span data-i18n="m1p_diag_backup_sub">Encrypted backups</span>
+                                </div>
+                            </div>
+                            <div class="schematic-branch-card">
+                                <div class="schematic-branch-icon schematic-branch-icon-icloud">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                                </div>
+                                <div>
+                                    <strong data-i18n="m1p_diag_icloud">Private iCloud</strong>
+                                    <span data-i18n="m1p_diag_icloud_sub">Optional sync (Pro)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <!-- Section 04: Pricing -->
         <section class="section pricing-section" id="pricing">
             <div class="container">
-                <div class="section-heading">
-                    <div class="eyebrow glass-pill stagger-fade-in" data-i18n="pricing_eyebrow">Pricing</div>
+                <div class="section-heading center">
+                    <div class="section-kicker stagger-fade-in" data-i18n="pricing_eyebrow">04 / Pricing</div>
                     <h2 class="stagger-fade-in" data-i18n="pricing_title">Simple pricing, no surprises.</h2>
                     <p class="hero-text stagger-fade-in" data-i18n="pricing_subtitle">
                         Everything you need is free to start. Upgrade to Passo Pro for unlimited items and cross-device iCloud sync.
@@ -426,14 +563,14 @@
                 </div>
 
                 <div class="pricing-toggle-wrapper stagger-fade-in">
-                    <div class="pricing-toggle" id="pricing-toggle" role="group" aria-label="Billing period">
+                    <div class="pricing-toggle" id="pricing-toggle" role="group" aria-label="Billing period" data-i18n-aria="billing_period_aria">
                         <button type="button" class="toggle-btn active" id="toggle-annual" aria-pressed="true" data-i18n="pricing_annual">Annual</button>
                         <button type="button" class="toggle-btn" id="toggle-monthly" aria-pressed="false" data-i18n="pricing_monthly">Monthly</button>
                     </div>
                 </div>
 
                 <div class="pricing-grid">
-                    <article class="pricing-card pricing-card-free glass-panel interactive-card stagger-fade-in">
+                    <article class="pricing-card pricing-card-free stagger-fade-in">
                         <div class="pricing-card-header">
                             <div class="plan-name" data-i18n="plan_free_name">Free</div>
                             <div class="plan-price">
@@ -445,17 +582,17 @@
                             </p>
                         </div>
                         <ul class="feature-list">
-                            <li class="feature-item"><span class="feat-check">✓</span> <span data-i18n="feat_limit">Up to 50 items (passwords, passkeys, IDs, cards &amp; environments)</span></li>
+                            <li class="feature-item"><span class="feat-check">✓</span> <span data-i18n="feat_limit">Create up to 50 items (full vault import free)</span></li>
                             <li class="feature-item"><span class="feat-check">✓</span> <span data-i18n="feat_biometric">Face ID &amp; Touch ID unlock</span></li>
                             <li class="feature-item"><span class="feat-check">✓</span> <span data-i18n="feat_import">Import from 1Password, Bitwarden &amp; more</span></li>
                             <li class="feature-item"><span class="feat-check">✓</span> <span data-i18n="feat_autofill">Safari &amp; Chrome autofill with 2FA</span></li>
                             <li class="feature-item"><span class="feat-check">✓</span> <span data-i18n="feat_cli_free">Developer CLI &amp; Environments</span></li>
-                            <li class="feature-item feat-unavail"><span class="feat-cross">✗</span> <span data-i18n="feat_sync_lock">iCloud sync &amp; unlimited items (Pro)</span></li>
+                            <li class="feature-item feat-unavail"><span class="feat-cross">✗</span> <span data-i18n="feat_sync_lock">iCloud sync &amp; unlimited items</span></li>
                         </ul>
-                        <a class="button button-glass pricing-cta" href="https://apps.apple.com/app/id6757607918" data-i18n="plan_free_cta">Download Free</a>
+                        <a class="button button-secondary pricing-cta" href="https://apps.apple.com/app/id6757607918" data-store-link="mac" data-i18n="plan_free_cta">Download Free</a>
                     </article>
 
-                    <article class="pricing-card pricing-card-premium stagger-fade-in">
+                    <article class="pricing-card pricing-card-premium stagger-fade-in" style="transition-delay: 0.08s">
                         <div class="pricing-card-header">
                             <div class="plan-name-row">
                                 <div class="plan-name plan-name-light" data-i18n="plan_premium_name">Passo Pro</div>
@@ -465,7 +602,7 @@
                                 <span class="price-amount" id="premium-price-amount">$9.99</span>
                                 <span class="price-period" id="premium-price-period">/year</span>
                             </div>
-                            <div class="price-note" id="premium-price-note" data-i18n="price_note_annual">≈ $0.83/mo · 1 Month Free Trial</div>
+                            <div class="price-note" id="premium-price-note" data-i18n="price_note_annual">≈ $0.83/mo · 1-Month Free Trial</div>
                             <p class="plan-desc plan-desc-light" data-i18n="plan_premium_desc">
                                 Everything in Free, plus unlimited vault items and seamless iCloud sync across all your Apple devices.
                             </p>
@@ -476,7 +613,7 @@
                             <li class="feature-item"><span class="feat-check feat-check-light">✓</span> <span data-i18n="feat_sync">iCloud sync, end-to-end encrypted</span></li>
                             <li class="feature-item"><span class="feat-check feat-check-light">✓</span> <span data-i18n="feat_multidevice">iPhone, iPad &amp; Mac, always in sync</span></li>
                         </ul>
-                        <a class="button button-glow pricing-cta pricing-cta-premium" href="https://apps.apple.com/app/id6757607918" data-i18n="plan_premium_cta">Start 1-Month Free Trial</a>
+                        <a class="button button-accent pricing-cta" href="https://apps.apple.com/app/id6757607918" data-store-link="mac" data-i18n="plan_premium_cta">Start 1-Month Free Trial</a>
                     </article>
                 </div>
 
@@ -486,27 +623,31 @@
             </div>
         </section>
 
-        <section class="section" id="platforms">
+        <!-- Section 05: Dark Obsidian Closing CTA -->
+        <section class="section cta-section" id="platforms">
             <div class="container">
-                <div class="cta-panel glass-panel" id="download">
-                    <div class="cta-glow"></div>
-                    <div class="cta-content stagger-fade-in" style="transition-delay: 0.1s">
-                        <div class="eyebrow glass-pill" data-i18n="cta_eyebrow">Get Passo</div>
+                <div class="cta-panel" id="download">
+                    <div class="cta-grid-bg" aria-hidden="true"></div>
+                    <div class="cta-content stagger-fade-in">
+                        <div class="cta-app-mark" aria-hidden="true">
+                            <img src="./icon.svg" alt="" width="40" height="40">
+                        </div>
+                        <div class="section-kicker section-kicker-dark" data-i18n="cta_eyebrow">Get Passo</div>
                         <h2 data-i18n="cta_title">Clean, native password management for iPhone and Mac.</h2>
                     </div>
-                    <div class="hero-actions stagger-fade-in" style="position: relative; z-index: 10; margin-top: 32px; transition-delay: 0.2s">
-                        <a class="button button-glow" href="https://apps.apple.com/app/id6757607918" data-store-link="ios" data-i18n="cta_dl_ios">Download for iPhone</a>
-                        <a class="button button-glass" href="https://apps.apple.com/app/id6757607918" data-store-link="mac" data-i18n="cta_dl_mac">Download for Mac</a>
-                        <a class="button button-glass" href="https://chromewebstore.google.com/detail/passo/foganognoheefgiklkinadlkjkgbikge" data-store-link="chrome" data-i18n="cta_dl_chrome">Add Chrome Extension</a>
+                    <div class="hero-actions cta-actions stagger-fade-in" style="transition-delay: 0.1s">
+                        <a class="button button-light button-lg" href="https://apps.apple.com/app/id6757607918" data-store-link="ios" data-i18n="cta_dl_ios">Download for iPhone</a>
+                        <a class="button button-dark-outline button-lg" href="https://apps.apple.com/app/id6757607918" data-store-link="mac" data-i18n="cta_dl_mac">Download for Mac</a>
+                        <a class="button button-dark-outline button-lg" href="https://chromewebstore.google.com/detail/passo/foganognoheefgiklkinadlkjkgbikge" data-store-link="chrome" data-i18n="cta_dl_chrome">Add Chrome Extension</a>
                     </div>
-                    <div class="platform-row stagger-fade-in" style="margin-top: 32px; transition-delay: 0.3s">
-                        <div class="platform-chip glass-badge" data-i18n="chip_ios">iOS &amp; iPadOS (Split View)</div>
-                        <div class="platform-chip glass-badge" data-i18n="chip_mac">macOS Native</div>
-                        <div class="platform-chip glass-badge" data-i18n="chip_browser_extensions">Safari &amp; Chrome Extensions</div>
-                        <div class="platform-chip glass-badge" data-i18n="chip_passkeys">Passkeys &amp; 2FA</div>
-                        <div class="platform-chip glass-badge" data-i18n="chip_history">Version History</div>
-                        <div class="platform-chip glass-badge" data-i18n="chip_env">Developer Environments</div>
-                        <div class="platform-chip glass-badge" data-i18n="chip_cli">Developer CLI &amp; Agent Skills</div>
+                    <div class="platform-row stagger-fade-in" style="transition-delay: 0.18s">
+                        <div class="platform-chip" data-i18n="chip_ios">iOS &amp; iPadOS (Split View)</div>
+                        <div class="platform-chip" data-i18n="chip_mac">macOS Native</div>
+                        <div class="platform-chip" data-i18n="chip_browser_extensions">Safari &amp; Chrome Extensions</div>
+                        <div class="platform-chip" data-i18n="chip_passkeys">Passkeys &amp; 2FA</div>
+                        <div class="platform-chip" data-i18n="chip_history">Version History</div>
+                        <div class="platform-chip" data-i18n="chip_env">Developer Environments</div>
+                        <div class="platform-chip" data-i18n="chip_cli">Developer CLI &amp; Agent Skills</div>
                     </div>
                 </div>
             </div>
@@ -528,22 +669,20 @@
         </div>
     </footer>
 
-    <script src="./script.js?v=2.10"></script>
+    <script src="./script.js?v=3.0"></script>
     <script>
-        // Simple observer for fade-in animations on scroll
         document.addEventListener("DOMContentLoaded", () => {
             if (!('IntersectionObserver' in window)) {
                 document.querySelectorAll('.slide-up, .fade-in, .stagger-fade-in').forEach((el) => el.classList.add('visible'));
                 return;
             }
-
             const observer = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
                         entry.target.classList.add('visible');
                     }
                 });
-            }, { threshold: 0.1 });
+            }, { threshold: 0.08 });
 
             document.querySelectorAll('.slide-up, .fade-in, .stagger-fade-in').forEach((el) => {
                 observer.observe(el);
